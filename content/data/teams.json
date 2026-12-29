@@ -1,0 +1,4320 @@
+[
+ {
+  "page": "2005 UEFA Champions League final",
+  "id": "milan05",
+  "xi": [
+   {
+    "pos": "GK",
+    "no": "1",
+    "title": "Dida (footballer, born 1973)",
+    "text": "Dida"
+   },
+   {
+    "pos": "RB",
+    "no": "2",
+    "title": "Cafu",
+    "text": "Cafu"
+   },
+   {
+    "pos": "CB",
+    "no": "31",
+    "title": "Jaap Stam",
+    "text": "Jaap Stam"
+   },
+   {
+    "pos": "CB",
+    "no": "13",
+    "title": "Alessandro Nesta",
+    "text": "Alessandro Nesta"
+   },
+   {
+    "pos": "LB",
+    "no": "3",
+    "title": "Paolo Maldini",
+    "text": "Paolo Maldini"
+   },
+   {
+    "pos": "DM",
+    "no": "21",
+    "title": "Andrea Pirlo",
+    "text": "Andrea Pirlo"
+   },
+   {
+    "pos": "RM",
+    "no": "8",
+    "title": "Gennaro Gattuso",
+    "text": "Gennaro Gattuso"
+   },
+   {
+    "pos": "LM",
+    "no": "20",
+    "title": "Clarence Seedorf",
+    "text": "Clarence Seedorf"
+   },
+   {
+    "pos": "AM",
+    "no": "22",
+    "title": "Kaká",
+    "text": "Kaká"
+   },
+   {
+    "pos": "CF",
+    "no": "7",
+    "title": "Andriy Shevchenko",
+    "text": "Andriy Shevchenko"
+   },
+   {
+    "pos": "CF",
+    "no": "11",
+    "title": "Hernán Crespo",
+    "text": "Hernán Crespo"
+   }
+  ]
+ },
+ {
+  "page": "2005 UEFA Champions League final",
+  "id": "liverpool05",
+  "xi": [
+   {
+    "pos": "GK",
+    "no": "1",
+    "title": "Jerzy Dudek",
+    "text": "Jerzy Dudek"
+   },
+   {
+    "pos": "RB",
+    "no": "3",
+    "title": "Steve Finnan",
+    "text": "Steve Finnan"
+   },
+   {
+    "pos": "CB",
+    "no": "23",
+    "title": "Jamie Carragher",
+    "text": "Jamie Carragher"
+   },
+   {
+    "pos": "CB",
+    "no": "4",
+    "title": "Sami Hyypiä",
+    "text": "Sami Hyypiä"
+   },
+   {
+    "pos": "LB",
+    "no": "21",
+    "title": "Djimi Traoré",
+    "text": "Djimi Traoré"
+   },
+   {
+    "pos": "DM",
+    "no": "14",
+    "title": "Xabi Alonso",
+    "text": "Xabi Alonso"
+   },
+   {
+    "pos": "RM",
+    "no": "10",
+    "title": "Luis García (footballer, born 1978)",
+    "text": "Luis García"
+   },
+   {
+    "pos": "CM",
+    "no": "8",
+    "title": "Steven Gerrard",
+    "text": "Steven Gerrard"
+   },
+   {
+    "pos": "LM",
+    "no": "6",
+    "title": "John Arne Riise",
+    "text": "John Arne Riise"
+   },
+   {
+    "pos": "SS",
+    "no": "7",
+    "title": "Harry Kewell",
+    "text": "Harry Kewell"
+   },
+   {
+    "pos": "CF",
+    "no": "5",
+    "title": "Milan Baroš",
+    "text": "Milan Baroš"
+   }
+  ]
+ },
+ {
+  "page": "2006 UEFA Champions League final",
+  "id": "barca06",
+  "xi": [
+   {
+    "pos": "GK",
+    "no": "1",
+    "title": "Víctor Valdés",
+    "text": "Víctor Valdés"
+   },
+   {
+    "pos": "RB",
+    "no": "23",
+    "title": "Oleguer Presas",
+    "text": "Oleguer"
+   },
+   {
+    "pos": "CB",
+    "no": "4",
+    "title": "Rafael Márquez",
+    "text": "Rafael Márquez"
+   },
+   {
+    "pos": "CB",
+    "no": "5",
+    "title": "Carles Puyol",
+    "text": "Carles Puyol"
+   },
+   {
+    "pos": "LB",
+    "no": "12",
+    "title": "Giovanni van Bronckhorst",
+    "text": "Giovanni van Bronckhorst"
+   },
+   {
+    "pos": "DM",
+    "no": "15",
+    "title": "Edmílson",
+    "text": "Edmílson"
+   },
+   {
+    "pos": "CM",
+    "no": "20",
+    "title": "Deco",
+    "text": "Deco"
+   },
+   {
+    "pos": "CM",
+    "no": "17",
+    "title": "Mark van Bommel",
+    "text": "Mark van Bommel"
+   },
+   {
+    "pos": "RW",
+    "no": "8",
+    "title": "Ludovic Giuly",
+    "text": "Ludovic Giuly"
+   },
+   {
+    "pos": "LW",
+    "no": "10",
+    "title": "Ronaldinho",
+    "text": "Ronaldinho"
+   },
+   {
+    "pos": "CF",
+    "no": "9",
+    "title": "Samuel Eto'o",
+    "text": "Samuel Eto'o"
+   }
+  ]
+ },
+ {
+  "page": "2006 UEFA Champions League final",
+  "id": "arsenal06",
+  "xi": [
+   {
+    "pos": "GK",
+    "no": "1",
+    "title": "Jens Lehmann",
+    "text": "Jens Lehmann"
+   },
+   {
+    "pos": "RB",
+    "no": "27",
+    "title": "Emmanuel Eboué",
+    "text": "Emmanuel Eboué"
+   },
+   {
+    "pos": "CB",
+    "no": "28",
+    "title": "Kolo Touré",
+    "text": "Kolo Touré"
+   },
+   {
+    "pos": "CB",
+    "no": "23",
+    "title": "Sol Campbell",
+    "text": "Sol Campbell"
+   },
+   {
+    "pos": "LB",
+    "no": "3",
+    "title": "Ashley Cole",
+    "text": "Ashley Cole"
+   },
+   {
+    "pos": "RM",
+    "no": "7",
+    "title": "Robert Pires",
+    "text": "Robert Pires"
+   },
+   {
+    "pos": "CM",
+    "no": "19",
+    "title": "Gilberto Silva",
+    "text": "Gilberto Silva"
+   },
+   {
+    "pos": "CM",
+    "no": "15",
+    "title": "Cesc Fàbregas",
+    "text": "Cesc Fàbregas"
+   },
+   {
+    "pos": "LM",
+    "no": "13",
+    "title": "Alexander Hleb",
+    "text": "Alexander Hleb"
+   },
+   {
+    "pos": "SS",
+    "no": "8",
+    "title": "Freddie Ljungberg",
+    "text": "Freddie Ljungberg"
+   },
+   {
+    "pos": "CF",
+    "no": "14",
+    "title": "Thierry Henry",
+    "text": "Thierry Henry"
+   }
+  ]
+ },
+ {
+  "page": "1999 UEFA Champions League final",
+  "id": "a",
+  "xi": [
+   {
+    "pos": "GK",
+    "no": "1",
+    "title": "Peter Schmeichel",
+    "text": "Peter Schmeichel"
+   },
+   {
+    "pos": "RB",
+    "no": "2",
+    "title": "Gary Neville",
+    "text": "Gary Neville"
+   },
+   {
+    "pos": "CB",
+    "no": "5",
+    "title": "Ronny Johnsen",
+    "text": "Ronny Johnsen"
+   },
+   {
+    "pos": "CB",
+    "no": "6",
+    "title": "Jaap Stam",
+    "text": "Jaap Stam"
+   },
+   {
+    "pos": "LB",
+    "no": "3",
+    "title": "Denis Irwin",
+    "text": "Denis Irwin"
+   },
+   {
+    "pos": "RM",
+    "no": "11",
+    "title": "Ryan Giggs",
+    "text": "Ryan Giggs"
+   },
+   {
+    "pos": "CM",
+    "no": "7",
+    "title": "David Beckham",
+    "text": "David Beckham"
+   },
+   {
+    "pos": "CM",
+    "no": "8",
+    "title": "Nicky Butt",
+    "text": "Nicky Butt"
+   },
+   {
+    "pos": "LM",
+    "no": "15",
+    "title": "Jesper Blomqvist",
+    "text": "Jesper Blomqvist"
+   },
+   {
+    "pos": "CF",
+    "no": "19",
+    "title": "Dwight Yorke",
+    "text": "Dwight Yorke"
+   },
+   {
+    "pos": "CF |",
+    "title": "??|CF ||'''9 '''||{{flagicon|ENG}} [[Andy Cole]] || || {{suboff|81}}"
+   }
+  ]
+ },
+ {
+  "page": "1999 UEFA Champions League final",
+  "id": "b",
+  "xi": [
+   {
+    "pos": "GK",
+    "no": "1",
+    "title": "Oliver Kahn",
+    "text": "Oliver Kahn"
+   },
+   {
+    "pos": "SW",
+    "no": "10",
+    "title": "Lothar Matthäus",
+    "text": "Lothar Matthäus"
+   },
+   {
+    "pos": "RB",
+    "no": "2",
+    "title": "Markus Babbel",
+    "text": "Markus Babbel"
+   },
+   {
+    "pos": "CB",
+    "no": "25",
+    "title": "Thomas Linke",
+    "text": "Thomas Linke"
+   },
+   {
+    "pos": "CB",
+    "no": "4",
+    "title": "Samuel Kuffour",
+    "text": "Samuel Kuffour"
+   },
+   {
+    "pos": "LB",
+    "no": "18",
+    "title": "Michael Tarnat",
+    "text": "Michael Tarnat"
+   },
+   {
+    "pos": "CM",
+    "no": "11",
+    "title": "Stefan Effenberg",
+    "text": "Stefan Effenberg"
+   },
+   {
+    "pos": "CM",
+    "no": "16",
+    "title": "Jens Jeremies",
+    "text": "Jens Jeremies"
+   },
+   {
+    "pos": "RF",
+    "no": "14",
+    "title": "Mario Basler",
+    "text": "Mario Basler"
+   },
+   {
+    "pos": "CF",
+    "no": "19",
+    "title": "Carsten Jancker",
+    "text": "Carsten Jancker"
+   },
+   {
+    "pos": "LF",
+    "no": "21",
+    "title": "Alexander Zickler",
+    "text": "Alexander Zickler"
+   }
+  ]
+ },
+ {
+  "page": "2004 UEFA Champions League final",
+  "id": "monaco04",
+  "xi": [
+   {
+    "pos": "GK",
+    "no": "30",
+    "title": "Flavio Roma",
+    "text": "Flavio Roma"
+   },
+   {
+    "pos": "RB",
+    "no": "4",
+    "title": "Hugo Ibarra",
+    "text": "Hugo Ibarra"
+   },
+   {
+    "pos": "CB",
+    "no": "27",
+    "title": "Julien Rodriguez",
+    "text": "Julien Rodriguez"
+   },
+   {
+    "pos": "CB",
+    "no": "32",
+    "title": "Gaël Givet",
+    "text": "Gaël Givet"
+   },
+   {
+    "pos": "LB",
+    "no": "3",
+    "title": "Patrice Evra",
+    "text": "Patrice Evra"
+   },
+   {
+    "pos": "CM",
+    "no": "14",
+    "title": "Édouard Cissé",
+    "text": "Édouard Cissé"
+   },
+   {
+    "pos": "CM",
+    "no": "7",
+    "title": "Lucas Bernardi",
+    "text": "Lucas Bernardi"
+   },
+   {
+    "pos": "CM",
+    "no": "15",
+    "title": "Akis Zikos",
+    "text": "Akis Zikos"
+   },
+   {
+    "pos": "RW",
+    "no": "8",
+    "title": "Ludovic Giuly",
+    "text": "Ludovic Giuly"
+   },
+   {
+    "pos": "LW",
+    "no": "25",
+    "title": "Jérôme Rothen",
+    "text": "Jérôme Rothen"
+   },
+   {
+    "pos": "CF",
+    "no": "10",
+    "title": "Fernando Morientes",
+    "text": "Fernando Morientes"
+   }
+  ]
+ },
+ {
+  "page": "2004 UEFA Champions League final",
+  "id": "porto04",
+  "xi": [
+   {
+    "pos": "GK",
+    "no": "99",
+    "title": "Vítor Baía",
+    "text": "Vítor Baía"
+   },
+   {
+    "pos": "RB",
+    "no": "22",
+    "title": "Paulo Ferreira",
+    "text": "Paulo Ferreira"
+   },
+   {
+    "pos": "CB",
+    "no": "2",
+    "title": "Jorge Costa",
+    "text": "Jorge Costa"
+   },
+   {
+    "pos": "CB",
+    "no": "4",
+    "title": "Ricardo Carvalho",
+    "text": "Ricardo Carvalho"
+   },
+   {
+    "pos": "LB",
+    "no": "8",
+    "title": "Nuno Valente",
+    "text": "Nuno Valente"
+   },
+   {
+    "pos": "DM",
+    "no": "6",
+    "title": "Costinha",
+    "text": "Costinha"
+   },
+   {
+    "pos": "CM",
+    "no": "23",
+    "title": "Pedro Mendes (footballer, born 1979)",
+    "text": "Pedro Mendes"
+   },
+   {
+    "pos": "CM",
+    "no": "18",
+    "title": "Maniche",
+    "text": "Maniche"
+   },
+   {
+    "pos": "AM",
+    "no": "10",
+    "title": "Deco",
+    "text": "Deco"
+   },
+   {
+    "pos": "CF",
+    "no": "19",
+    "title": "Carlos Alberto (footballer, born December 1984)",
+    "text": "Carlos Alberto"
+   },
+   {
+    "pos": "CF",
+    "no": "11",
+    "title": "Derlei",
+    "text": "Derlei"
+   }
+  ]
+ },
+ {
+  "page": "2003 UEFA Champions League final",
+  "id": "juve03",
+  "xi": [
+   {
+    "pos": "GK",
+    "no": "1",
+    "title": "Gianluigi Buffon",
+    "text": "Gianluigi Buffon"
+   },
+   {
+    "pos": "RB",
+    "no": "21",
+    "title": "Lilian Thuram",
+    "text": "Lilian Thuram"
+   },
+   {
+    "pos": "CB",
+    "no": "2",
+    "title": "Ciro Ferrara",
+    "text": "Ciro Ferrara"
+   },
+   {
+    "pos": "CB",
+    "no": "5",
+    "title": "Igor Tudor",
+    "text": "Igor Tudor"
+   },
+   {
+    "pos": "LB",
+    "no": "4",
+    "title": "Paolo Montero",
+    "text": "Paolo Montero"
+   },
+   {
+    "pos": "RM",
+    "no": "16",
+    "title": "Mauro Camoranesi",
+    "text": "Mauro Camoranesi"
+   },
+   {
+    "pos": "CM",
+    "no": "3",
+    "title": "Alessio Tacchinardi",
+    "text": "Alessio Tacchinardi"
+   },
+   {
+    "pos": "CM",
+    "no": "26",
+    "title": "Edgar Davids",
+    "text": "Edgar Davids"
+   },
+   {
+    "pos": "LM",
+    "no": "19",
+    "title": "Gianluca Zambrotta",
+    "text": "Gianluca Zambrotta"
+   },
+   {
+    "pos": "CF",
+    "no": "17",
+    "title": "David Trezeguet",
+    "text": "David Trezeguet"
+   },
+   {
+    "pos": "CF",
+    "no": "10",
+    "title": "Alessandro Del Piero",
+    "text": "Alessandro Del Piero"
+   }
+  ]
+ },
+ {
+  "page": "2003 UEFA Champions League final",
+  "id": "milan03",
+  "xi": [
+   {
+    "pos": "GK",
+    "no": "12",
+    "title": "Dida (footballer, born 1973)",
+    "text": "Dida"
+   },
+   {
+    "pos": "RB",
+    "no": "19",
+    "title": "Alessandro Costacurta",
+    "text": "Alessandro Costacurta"
+   },
+   {
+    "pos": "CB",
+    "no": "13",
+    "title": "Alessandro Nesta",
+    "text": "Alessandro Nesta"
+   },
+   {
+    "pos": "CB",
+    "no": "3",
+    "title": "Paolo Maldini",
+    "text": "Paolo Maldini"
+   },
+   {
+    "pos": "LB",
+    "no": "4",
+    "title": "Kakha Kaladze",
+    "text": "Kakha Kaladze"
+   },
+   {
+    "pos": "RM",
+    "no": "8",
+    "title": "Gennaro Gattuso",
+    "text": "Gennaro Gattuso"
+   },
+   {
+    "pos": "CM",
+    "no": "21",
+    "title": "Andrea Pirlo",
+    "text": "Andrea Pirlo"
+   },
+   {
+    "pos": "LM",
+    "no": "20",
+    "title": "Clarence Seedorf",
+    "text": "Clarence Seedorf"
+   },
+   {
+    "pos": "AM",
+    "no": "10",
+    "title": "Rui Costa",
+    "text": "Rui Costa"
+   },
+   {
+    "pos": "CF",
+    "no": "7",
+    "title": "Andriy Shevchenko",
+    "text": "Andriy Shevchenko"
+   },
+   {
+    "pos": "CF",
+    "no": "9",
+    "title": "Filippo Inzaghi",
+    "text": "Filippo Inzaghi"
+   }
+  ]
+ },
+ {
+  "page": "2002 UEFA Champions League final",
+  "id": "lev02",
+  "xi": [
+   {
+    "pos": "GK",
+    "no": "1",
+    "title": "Hans-Jörg Butt",
+    "text": "Hans-Jörg Butt"
+   },
+   {
+    "pos": "RB",
+    "no": "26",
+    "title": "Zoltán Sebescen",
+    "text": "Zoltán Sebescen"
+   },
+   {
+    "pos": "CB",
+    "no": "6",
+    "title": "Boris Živković",
+    "text": "Boris Živković"
+   },
+   {
+    "pos": "CB",
+    "no": "19",
+    "title": "Lúcio",
+    "text": "Lúcio"
+   },
+   {
+    "pos": "LB",
+    "no": "35",
+    "title": "Diego Placente",
+    "text": "Diego Placente"
+   },
+   {
+    "pos": "DM",
+    "no": "28",
+    "title": "Carsten Ramelow",
+    "text": "Carsten Ramelow"
+   },
+   {
+    "pos": "RM",
+    "no": "25",
+    "title": "Bernd Schneider (footballer)",
+    "text": "Bernd Schneider"
+   },
+   {
+    "pos": "CM",
+    "no": "13",
+    "title": "Michael Ballack",
+    "text": "Michael Ballack"
+   },
+   {
+    "pos": "LM",
+    "no": "23",
+    "title": "Thomas Brdarić",
+    "text": "Thomas Brdarić"
+   },
+   {
+    "pos": "AM",
+    "no": "10",
+    "title": "Yıldıray Baştürk",
+    "text": "Yıldıray Baştürk"
+   },
+   {
+    "pos": "CF",
+    "no": "27",
+    "title": "Oliver Neuville",
+    "text": "Oliver Neuville"
+   }
+  ]
+ },
+ {
+  "page": "2002 UEFA Champions League final",
+  "id": "real02",
+  "xi": [
+   {
+    "pos": "GK",
+    "no": "13",
+    "title": "César Sánchez",
+    "text": "César"
+   },
+   {
+    "pos": "RB",
+    "no": "2",
+    "title": "Míchel Salgado",
+    "text": "Míchel Salgado"
+   },
+   {
+    "pos": "CB",
+    "no": "4",
+    "title": "Fernando Hierro",
+    "text": "Fernando Hierro"
+   },
+   {
+    "pos": "CB",
+    "no": "6",
+    "title": "Iván Helguera",
+    "text": "Iván Helguera"
+   },
+   {
+    "pos": "LB",
+    "no": "3",
+    "title": "Roberto Carlos",
+    "text": "Roberto Carlos"
+   },
+   {
+    "pos": "DM",
+    "no": "24",
+    "title": "Claude Makélélé",
+    "text": "Claude Makélélé"
+   },
+   {
+    "pos": "RM",
+    "no": "10",
+    "title": "Luís Figo",
+    "text": "Luís Figo"
+   },
+   {
+    "pos": "LM",
+    "no": "21",
+    "title": "Santiago Solari",
+    "text": "Santiago Solari"
+   },
+   {
+    "pos": "AM",
+    "no": "5",
+    "title": "Zinedine Zidane",
+    "text": "Zinedine Zidane"
+   },
+   {
+    "pos": "CF",
+    "no": "7",
+    "title": "Raúl (footballer)",
+    "text": "Raúl"
+   },
+   {
+    "pos": "CF",
+    "no": "9",
+    "title": "Fernando Morientes",
+    "text": "Fernando Morientes"
+   }
+  ]
+ },
+ {
+  "page": "2001 UEFA Champions League final",
+  "id": "bayern01",
+  "xi": [
+   {
+    "pos": "GK",
+    "no": "1",
+    "title": "Oliver Kahn",
+    "text": "Oliver Kahn"
+   },
+   {
+    "pos": "CB",
+    "no": "4",
+    "title": "Samuel Kuffour",
+    "text": "Samuel Kuffour"
+   },
+   {
+    "pos": "CB",
+    "no": "5",
+    "title": "Patrik Andersson",
+    "text": "Patrik Andersson"
+   },
+   {
+    "pos": "CB",
+    "no": "25",
+    "title": "Thomas Linke",
+    "text": "Thomas Linke"
+   },
+   {
+    "pos": "RWB",
+    "no": "2",
+    "title": "Willy Sagnol",
+    "text": "Willy Sagnol"
+   },
+   {
+    "pos": "LWB",
+    "no": "3",
+    "title": "Bixente Lizarazu",
+    "text": "Bixente Lizarazu"
+   },
+   {
+    "pos": "CM",
+    "no": "23",
+    "title": "Owen Hargreaves",
+    "text": "Owen Hargreaves"
+   },
+   {
+    "pos": "CM",
+    "no": "11",
+    "title": "Stefan Effenberg",
+    "text": "Stefan Effenberg"
+   },
+   {
+    "pos": "AM",
+    "no": "7",
+    "title": "Mehmet Scholl",
+    "text": "Mehmet Scholl"
+   },
+   {
+    "pos": "AM",
+    "no": "20",
+    "title": "Hasan Salihamidžić",
+    "text": "Hasan Salihamidžić"
+   },
+   {
+    "pos": "CF",
+    "no": "9",
+    "title": "Giovane Élber",
+    "text": "Giovane Élber"
+   }
+  ]
+ },
+ {
+  "page": "2001 UEFA Champions League final",
+  "id": "valencia01",
+  "xi": [
+   {
+    "pos": "GK",
+    "no": "1",
+    "title": "Santiago Cañizares",
+    "text": "Santiago Cañizares"
+   },
+   {
+    "pos": "RB",
+    "no": "20",
+    "title": "Jocelyn Angloma",
+    "text": "Jocelyn Angloma"
+   },
+   {
+    "pos": "CB",
+    "no": "12",
+    "title": "Roberto Ayala",
+    "text": "Roberto Ayala"
+   },
+   {
+    "pos": "CB",
+    "no": "2",
+    "title": "Mauricio Pellegrino",
+    "text": "Mauricio Pellegrino"
+   },
+   {
+    "pos": "LB",
+    "no": "15",
+    "title": "Amedeo Carboni",
+    "text": "Amedeo Carboni"
+   },
+   {
+    "pos": "DM",
+    "no": "19",
+    "title": "Rubén Baraja",
+    "text": "Rubén Baraja"
+   },
+   {
+    "pos": "RM",
+    "no": "6",
+    "title": "Gaizka Mendieta",
+    "text": "Gaizka Mendieta"
+   },
+   {
+    "pos": "LM",
+    "no": "18",
+    "title": "Kily González",
+    "text": "Kily González"
+   },
+   {
+    "pos": "AM",
+    "no": "35",
+    "title": "Pablo Aimar",
+    "text": "Pablo Aimar"
+   },
+   {
+    "pos": "CF",
+    "no": "17",
+    "title": "Juan Sánchez (footballer, born 1972)",
+    "text": "Juan Ginés Sánchez"
+   },
+   {
+    "pos": "CF",
+    "no": "7",
+    "title": "John Carew",
+    "text": "John Carew"
+   }
+  ]
+ },
+ {
+  "page": "1998 UEFA Champions League final",
+  "id": "juve98",
+  "xi": [
+   {
+    "pos": "GK",
+    "no": "1",
+    "title": "Angelo Peruzzi",
+    "text": "Angelo Peruzzi"
+   },
+   {
+    "pos": "RB",
+    "no": "3",
+    "title": "Moreno Torricelli",
+    "text": "Moreno Torricelli"
+   },
+   {
+    "pos": "CB",
+    "no": "13",
+    "title": "Mark Iuliano",
+    "text": "Mark Iuliano"
+   },
+   {
+    "pos": "CB",
+    "no": "4",
+    "title": "Paolo Montero",
+    "text": "Paolo Montero"
+   },
+   {
+    "pos": "LB",
+    "no": "22",
+    "title": "Gianluca Pessotto",
+    "text": "Gianluca Pessotto"
+   },
+   {
+    "pos": "RM",
+    "no": "7",
+    "title": "Angelo Di Livio",
+    "text": "Angelo Di Livio"
+   },
+   {
+    "pos": "CM",
+    "no": "14",
+    "title": "Didier Deschamps",
+    "text": "Didier Deschamps"
+   },
+   {
+    "pos": "CM",
+    "no": "26",
+    "title": "Edgar Davids",
+    "text": "Edgar Davids"
+   },
+   {
+    "pos": "LM",
+    "no": "10",
+    "title": "Alessandro Del Piero",
+    "text": "Alessandro Del Piero"
+   },
+   {
+    "pos": "AM",
+    "no": "21",
+    "title": "Zinedine Zidane",
+    "text": "Zinedine Zidane"
+   },
+   {
+    "pos": "CF",
+    "no": "9",
+    "title": "Filippo Inzaghi",
+    "text": "Filippo Inzaghi"
+   }
+  ]
+ },
+ {
+  "page": "1998 UEFA Champions League final",
+  "id": "real98",
+  "xi": [
+   {
+    "pos": "GK",
+    "no": "25",
+    "title": "Bodo Illgner",
+    "text": "Bodo Illgner"
+   },
+   {
+    "pos": "RB",
+    "no": "17",
+    "title": "Christian Panucci",
+    "text": "Christian Panucci"
+   },
+   {
+    "pos": "CB",
+    "no": "5",
+    "title": "Manolo Sanchís",
+    "text": "Manolo Sanchís"
+   },
+   {
+    "pos": "CB",
+    "no": "4",
+    "title": "Fernando Hierro",
+    "text": "Fernando Hierro"
+   },
+   {
+    "pos": "LB",
+    "no": "3",
+    "title": "Roberto Carlos",
+    "text": "Roberto Carlos"
+   },
+   {
+    "pos": "DM",
+    "no": "27",
+    "title": "Christian Karembeu",
+    "text": "Christian Karembeu"
+   },
+   {
+    "pos": "DM",
+    "no": "6",
+    "title": "Fernando Redondo",
+    "text": "Fernando Redondo"
+   },
+   {
+    "pos": "CM",
+    "no": "10",
+    "title": "Clarence Seedorf",
+    "text": "Clarence Seedorf"
+   },
+   {
+    "pos": "AM",
+    "no": "15",
+    "title": "Fernando Morientes",
+    "text": "Fernando Morientes"
+   },
+   {
+    "pos": "AM",
+    "no": "8",
+    "title": "Predrag Mijatović",
+    "text": "Predrag Mijatović"
+   },
+   {
+    "pos": "CF",
+    "no": "7",
+    "title": "Raúl (footballer)",
+    "text": "Raúl"
+   }
+  ]
+ },
+ {
+  "page": "1995 UEFA Champions League final",
+  "id": "a",
+  "xi": [
+   {
+    "pos": "GK",
+    "no": "1",
+    "title": "Edwin van der Sar",
+    "text": "Edwin van der Sar"
+   },
+   {
+    "pos": "RB",
+    "no": "2",
+    "title": "Michael Reiziger",
+    "text": "Michael Reiziger"
+   },
+   {
+    "pos": "CB",
+    "no": "3",
+    "title": "Danny Blind",
+    "text": "Danny Blind"
+   },
+   {
+    "pos": "DM",
+    "no": "4",
+    "title": "Frank Rijkaard",
+    "text": "Frank Rijkaard"
+   },
+   {
+    "pos": "LB",
+    "no": "5",
+    "title": "Frank de Boer",
+    "text": "Frank de Boer"
+   },
+   {
+    "pos": "RM",
+    "no": "6",
+    "title": "Clarence Seedorf",
+    "text": "Clarence Seedorf"
+   },
+   {
+    "pos": "RF",
+    "no": "7",
+    "title": "Finidi George",
+    "text": "Finidi George"
+   },
+   {
+    "pos": "LM",
+    "no": "8",
+    "title": "Edgar Davids",
+    "text": "Edgar Davids"
+   },
+   {
+    "pos": "CF",
+    "no": "9",
+    "title": "Ronald de Boer",
+    "text": "Ronald de Boer"
+   },
+   {
+    "pos": "AM",
+    "no": "10",
+    "title": "Jari Litmanen",
+    "text": "Jari Litmanen"
+   },
+   {
+    "pos": "LF",
+    "no": "11",
+    "title": "Marc Overmars",
+    "text": "Marc Overmars"
+   }
+  ]
+ },
+ {
+  "page": "1995 UEFA Champions League final",
+  "id": "b",
+  "xi": [
+   {
+    "pos": "GK",
+    "no": "1",
+    "title": "Sebastiano Rossi",
+    "text": "Sebastiano Rossi"
+   },
+   {
+    "pos": "RB",
+    "no": "2",
+    "title": "Christian Panucci",
+    "text": "Christian Panucci"
+   },
+   {
+    "pos": "CB",
+    "no": "5",
+    "title": "Alessandro Costacurta",
+    "text": "Alessandro Costacurta"
+   },
+   {
+    "pos": "CB",
+    "no": "6",
+    "title": "Franco Baresi",
+    "text": "Franco Baresi"
+   },
+   {
+    "pos": "LB",
+    "no": "3",
+    "title": "Paolo Maldini",
+    "text": "Paolo Maldini"
+   },
+   {
+    "pos": "DM",
+    "no": "4",
+    "title": "Demetrio Albertini",
+    "text": "Demetrio Albertini"
+   },
+   {
+    "pos": "DM",
+    "no": "8",
+    "title": "Marcel Desailly",
+    "text": "Marcel Desailly"
+   },
+   {
+    "pos": "RM",
+    "no": "7",
+    "title": "Roberto Donadoni",
+    "text": "Roberto Donadoni"
+   },
+   {
+    "pos": "LM",
+    "no": "10",
+    "title": "Zvonimir Boban",
+    "text": "Zvonimir Boban"
+   },
+   {
+    "pos": "SS",
+    "no": "11",
+    "title": "Marco Simone",
+    "text": "Marco Simone"
+   },
+   {
+    "pos": "CF",
+    "no": "9",
+    "title": "Daniele Massaro",
+    "text": "Daniele Massaro"
+   }
+  ]
+ },
+ {
+  "page": "2001 UEFA Cup final",
+  "id": "liv01",
+  "xi": [
+   {
+    "pos": "GK",
+    "no": "1",
+    "title": "Sander Westerveld",
+    "text": "Sander Westerveld"
+   },
+   {
+    "pos": "RB",
+    "no": "6",
+    "title": "Markus Babbel",
+    "text": "Markus Babbel"
+   },
+   {
+    "pos": "CB",
+    "no": "2",
+    "title": "Stéphane Henchoz",
+    "text": "Stéphane Henchoz"
+   },
+   {
+    "pos": "CB",
+    "no": "12",
+    "title": "Sami Hyypiä",
+    "text": "Sami Hyypiä"
+   },
+   {
+    "pos": "LB",
+    "no": "23",
+    "title": "Jamie Carragher",
+    "text": "Jamie Carragher"
+   },
+   {
+    "pos": "RM",
+    "no": "17",
+    "title": "Steven Gerrard",
+    "text": "Steven Gerrard"
+   },
+   {
+    "pos": "CM",
+    "no": "16",
+    "title": "Dietmar Hamann",
+    "text": "Dietmar Hamann"
+   },
+   {
+    "pos": "CM",
+    "no": "21",
+    "title": "Gary McAllister",
+    "text": "Gary McAllister"
+   },
+   {
+    "pos": "LM",
+    "no": "13",
+    "title": "Danny Murphy (footballer, born 1977)",
+    "text": "Danny Murphy"
+   },
+   {
+    "pos": "CF",
+    "no": "10",
+    "title": "Michael Owen",
+    "text": "Michael Owen"
+   },
+   {
+    "pos": "CF",
+    "no": "8",
+    "title": "Emile Heskey",
+    "text": "Emile Heskey"
+   }
+  ]
+ },
+ {
+  "page": "2001 UEFA Cup final",
+  "id": "alaves01",
+  "xi": [
+   {
+    "pos": "GK",
+    "no": "1",
+    "title": "Martín Herrera",
+    "text": "Martín Herrera"
+   },
+   {
+    "pos": "CB",
+    "no": "4",
+    "title": "Dan Eggen",
+    "text": "Dan Eggen"
+   },
+   {
+    "pos": "CB",
+    "no": "5",
+    "title": "Antonio Karmona",
+    "text": "Antonio Karmona"
+   },
+   {
+    "pos": "CB",
+    "no": "6",
+    "title": "Óscar Téllez",
+    "text": "Óscar Téllez"
+   },
+   {
+    "pos": "RWB",
+    "no": "2",
+    "title": "Cosmin Contra",
+    "text": "Cosmin Contra"
+   },
+   {
+    "pos": "LWB",
+    "no": "7",
+    "title": "Delfí Geli",
+    "text": "Delfí Geli"
+   },
+   {
+    "pos": "DM",
+    "no": "15",
+    "title": "Ivan Tomić",
+    "text": "Ivan Tomić"
+   },
+   {
+    "pos": "CM",
+    "no": "16",
+    "title": "Hermes Desio",
+    "text": "Hermes Desio"
+   },
+   {
+    "pos": "CM",
+    "no": "18",
+    "title": "Martín Astudillo",
+    "text": "Martín Astudillo"
+   },
+   {
+    "pos": "AM",
+    "no": "14",
+    "title": "Jordi Cruyff",
+    "text": "Jordi Cruyff"
+   },
+   {
+    "pos": "CF",
+    "no": "9",
+    "title": "Javi Moreno (footballer, born 1974)",
+    "text": "Javi Moreno"
+   }
+  ]
+ },
+ {
+  "page": "2008 UEFA Champions League final",
+  "id": "united08",
+  "xi": [
+   {
+    "pos": "GK",
+    "no": "1",
+    "title": "Edwin van der Sar",
+    "text": "Edwin van der Sar"
+   },
+   {
+    "pos": "RB",
+    "no": "6",
+    "title": "Wes Brown",
+    "text": "Wes Brown"
+   },
+   {
+    "pos": "CB",
+    "no": "5",
+    "title": "Rio Ferdinand",
+    "text": "Rio Ferdinand"
+   },
+   {
+    "pos": "CB",
+    "no": "15",
+    "title": "Nemanja Vidić",
+    "text": "Nemanja Vidić"
+   },
+   {
+    "pos": "LB",
+    "no": "3",
+    "title": "Patrice Evra",
+    "text": "Patrice Evra"
+   },
+   {
+    "pos": "RM",
+    "no": "4",
+    "title": "Owen Hargreaves",
+    "text": "Owen Hargreaves"
+   },
+   {
+    "pos": "CM",
+    "no": "18",
+    "title": "Paul Scholes",
+    "text": "Paul Scholes"
+   },
+   {
+    "pos": "CM",
+    "no": "16",
+    "title": "Michael Carrick",
+    "text": "Michael Carrick"
+   },
+   {
+    "pos": "LM",
+    "no": "7",
+    "title": "Cristiano Ronaldo",
+    "text": "Cristiano Ronaldo"
+   },
+   {
+    "pos": "CF",
+    "no": "10",
+    "title": "Wayne Rooney",
+    "text": "Wayne Rooney"
+   },
+   {
+    "pos": "CF",
+    "no": "32",
+    "title": "Carlos Tevez",
+    "text": "Carlos Tevez"
+   }
+  ]
+ },
+ {
+  "page": "2008 UEFA Champions League final",
+  "id": "chelsea08",
+  "xi": [
+   {
+    "pos": "GK",
+    "no": "1",
+    "title": "Petr Čech",
+    "text": "Petr Čech"
+   },
+   {
+    "pos": "RB",
+    "no": "5",
+    "title": "Michael Essien",
+    "text": "Michael Essien"
+   },
+   {
+    "pos": "CB",
+    "no": "6",
+    "title": "Ricardo Carvalho",
+    "text": "Ricardo Carvalho"
+   },
+   {
+    "pos": "CB",
+    "no": "26",
+    "title": "John Terry",
+    "text": "John Terry"
+   },
+   {
+    "pos": "LB",
+    "no": "3",
+    "title": "Ashley Cole",
+    "text": "Ashley Cole"
+   },
+   {
+    "pos": "DM",
+    "no": "4",
+    "title": "Claude Makélélé",
+    "text": "Claude Makélélé"
+   },
+   {
+    "pos": "CM",
+    "no": "13",
+    "title": "Michael Ballack",
+    "text": "Michael Ballack"
+   },
+   {
+    "pos": "CM",
+    "no": "8",
+    "title": "Frank Lampard",
+    "text": "Frank Lampard"
+   },
+   {
+    "pos": "RW",
+    "no": "10",
+    "title": "Joe Cole",
+    "text": "Joe Cole"
+   },
+   {
+    "pos": "LW",
+    "no": "15",
+    "title": "Florent Malouda",
+    "text": "Florent Malouda"
+   },
+   {
+    "pos": "CF",
+    "no": "11",
+    "title": "Didier Drogba",
+    "text": "Didier Drogba"
+   }
+  ]
+ },
+ {
+  "page": "1996 UEFA Champions League final",
+  "id": "a",
+  "xi": [
+   {
+    "pos": "GK",
+    "no": "1",
+    "title": "Edwin van der Sar",
+    "text": "Edwin van der Sar"
+   },
+   {
+    "pos": "RB",
+    "no": "2",
+    "title": "Sonny Silooy",
+    "text": "Sonny Silooy"
+   },
+   {
+    "pos": "CB",
+    "no": "3",
+    "title": "Danny Blind",
+    "text": "Danny Blind"
+   },
+   {
+    "pos": "DM",
+    "no": "4",
+    "title": "Frank de Boer",
+    "text": "Frank de Boer"
+   },
+   {
+    "pos": "LB",
+    "no": "5",
+    "title": "Winston Bogarde",
+    "text": "Winston Bogarde"
+   },
+   {
+    "pos": "RM",
+    "no": "6",
+    "title": "Ronald de Boer",
+    "text": "Ronald de Boer"
+   },
+   {
+    "pos": "RW",
+    "no": "7",
+    "title": "Finidi George",
+    "text": "Finidi George"
+   },
+   {
+    "pos": "LM",
+    "no": "8",
+    "title": "Edgar Davids",
+    "text": "Edgar Davids"
+   },
+   {
+    "pos": "CF",
+    "no": "9",
+    "title": "Nwankwo Kanu",
+    "text": "Nwankwo Kanu"
+   },
+   {
+    "pos": "AM",
+    "no": "10",
+    "title": "Jari Litmanen",
+    "text": "Jari Litmanen"
+   },
+   {
+    "pos": "LW",
+    "no": "11",
+    "title": "Kiki Musampa",
+    "text": "Kiki Musampa"
+   }
+  ]
+ },
+ {
+  "page": "1996 UEFA Champions League final",
+  "id": "b",
+  "xi": [
+   {
+    "pos": "GK",
+    "no": "1",
+    "title": "Angelo Peruzzi",
+    "text": "Angelo Peruzzi"
+   },
+   {
+    "pos": "RB",
+    "no": "4",
+    "title": "Moreno Torricelli",
+    "text": "Moreno Torricelli"
+   },
+   {
+    "pos": "CB",
+    "no": "2",
+    "title": "Ciro Ferrara",
+    "text": "Ciro Ferrara"
+   },
+   {
+    "pos": "CB",
+    "no": "5",
+    "title": "Pietro Vierchowod",
+    "text": "Pietro Vierchowod"
+   },
+   {
+    "pos": "LB",
+    "no": "3",
+    "title": "Gianluca Pessotto",
+    "text": "Gianluca Pessotto"
+   },
+   {
+    "pos": "CM",
+    "no": "7",
+    "title": "Didier Deschamps",
+    "text": "Didier Deschamps"
+   },
+   {
+    "pos": "DM",
+    "no": "6",
+    "title": "Paulo Sousa",
+    "text": "Paulo Sousa"
+   },
+   {
+    "pos": "CM",
+    "no": "8",
+    "title": "Antonio Conte",
+    "text": "Antonio Conte"
+   },
+   {
+    "pos": "RW",
+    "no": "11",
+    "title": "Fabrizio Ravanelli",
+    "text": "Fabrizio Ravanelli"
+   },
+   {
+    "pos": "CF",
+    "no": "9",
+    "title": "Gianluca Vialli",
+    "text": "Gianluca Vialli"
+   },
+   {
+    "pos": "LW",
+    "no": "10",
+    "title": "Alessandro Del Piero",
+    "text": "Alessandro Del Piero"
+   }
+  ]
+ },
+ {
+  "page": "1989 European Cup final",
+  "id": "a",
+  "xi": [
+   {
+    "pos": "GK",
+    "no": "1",
+    "title": "Silviu Lung",
+    "text": "Silviu Lung"
+   },
+   {
+    "pos": "RB",
+    "no": "2",
+    "title": "Dan Petrescu",
+    "text": "Dan Petrescu"
+   },
+   {
+    "pos": "CB",
+    "no": "3",
+    "title": "Nicolae Ungureanu",
+    "text": "Nicolae Ungureanu"
+   },
+   {
+    "pos": "CB",
+    "no": "4",
+    "title": "Adrian Bumbescu",
+    "text": "Adrian Bumbescu"
+   },
+   {
+    "pos": "RM",
+    "no": "5",
+    "title": "Tudorel Stoica",
+    "text": "Tudorel Stoica"
+   },
+   {
+    "pos": "LB",
+    "no": "6",
+    "title": "Ștefan Iovan",
+    "text": "Ștefan Iovan"
+   },
+   {
+    "pos": "CF",
+    "no": "7",
+    "title": "Marius Lăcătuș",
+    "text": "Marius Lăcătuș"
+   },
+   {
+    "pos": "CM",
+    "no": "8",
+    "title": "Daniel Minea",
+    "text": "Daniel Minea"
+   },
+   {
+    "pos": "CF",
+    "no": "9",
+    "title": "Victor Pițurcă",
+    "text": "Victor Pițurcă"
+   },
+   {
+    "pos": "CM",
+    "no": "10",
+    "title": "Gheorghe Hagi",
+    "text": "Gheorghe Hagi"
+   },
+   {
+    "pos": "LM",
+    "no": "11",
+    "title": "Iosif Rotariu",
+    "text": "Iosif Rotariu"
+   }
+  ]
+ },
+ {
+  "page": "1989 European Cup final",
+  "id": "b",
+  "xi": [
+   {
+    "pos": "GK",
+    "no": "1",
+    "title": "Giovanni Galli",
+    "text": "Giovanni Galli"
+   },
+   {
+    "pos": "RB",
+    "no": "2",
+    "title": "Mauro Tassotti",
+    "text": "Mauro Tassotti"
+   },
+   {
+    "pos": "LB",
+    "no": "3",
+    "title": "Paolo Maldini",
+    "text": "Paolo Maldini"
+   },
+   {
+    "pos": "RM",
+    "no": "4",
+    "title": "Angelo Colombo",
+    "text": "Angelo Colombo"
+   },
+   {
+    "pos": "CB",
+    "no": "5",
+    "title": "Alessandro Costacurta",
+    "text": "Alessandro Costacurta"
+   },
+   {
+    "pos": "CB",
+    "no": "6",
+    "title": "Franco Baresi",
+    "text": "Franco Baresi"
+   },
+   {
+    "pos": "LM",
+    "no": "7",
+    "title": "Roberto Donadoni",
+    "text": "Roberto Donadoni"
+   },
+   {
+    "pos": "CM",
+    "no": "8",
+    "title": "Frank Rijkaard",
+    "text": "Frank Rijkaard"
+   },
+   {
+    "pos": "CF",
+    "no": "9",
+    "title": "Marco van Basten",
+    "text": "Marco van Basten"
+   },
+   {
+    "pos": "AM",
+    "no": "10",
+    "title": "Ruud Gullit",
+    "text": "Ruud Gullit"
+   },
+   {
+    "pos": "CM",
+    "no": "11",
+    "title": "Carlo Ancelotti",
+    "text": "Carlo Ancelotti"
+   }
+  ]
+ },
+ {
+  "page": "2006 UEFA Cup final",
+  "id": "boro06",
+  "xi": [
+   {
+    "pos": "GK",
+    "no": "1",
+    "title": "Mark Schwarzer",
+    "text": "Mark Schwarzer"
+   },
+   {
+    "pos": "RB",
+    "no": "21",
+    "title": "Stuart Parnaby",
+    "text": "Stuart Parnaby"
+   },
+   {
+    "pos": "CB",
+    "no": "5",
+    "title": "Chris Riggott",
+    "text": "Chris Riggott"
+   },
+   {
+    "pos": "CB",
+    "no": "6",
+    "title": "Gareth Southgate",
+    "text": "Gareth Southgate"
+   },
+   {
+    "pos": "LB",
+    "no": "3",
+    "title": "Franck Queudrue",
+    "text": "Franck Queudrue"
+   },
+   {
+    "pos": "RM",
+    "no": "25",
+    "title": "James Morrison (footballer)",
+    "text": "James Morrison"
+   },
+   {
+    "pos": "CM",
+    "no": "10",
+    "title": "Fábio Rochemback",
+    "text": "Fábio Rochemback"
+   },
+   {
+    "pos": "CM",
+    "no": "7",
+    "title": "George Boateng",
+    "text": "George Boateng"
+   },
+   {
+    "pos": "LM",
+    "no": "19",
+    "title": "Stewart Downing",
+    "text": "Stewart Downing"
+   },
+   {
+    "pos": "CF",
+    "no": "36",
+    "title": "Mark Viduka",
+    "text": "Mark Viduka"
+   },
+   {
+    "pos": "CF",
+    "no": "9",
+    "title": "Jimmy Floyd Hasselbaink",
+    "text": "Jimmy Floyd Hasselbaink"
+   }
+  ]
+ },
+ {
+  "page": "2006 UEFA Cup final",
+  "id": "sevilla06",
+  "xi": [
+   {
+    "pos": "GK",
+    "no": "1",
+    "title": "Andrés Palop",
+    "text": "Andrés Palop"
+   },
+   {
+    "pos": "RB",
+    "no": "4",
+    "title": "Dani Alves",
+    "text": "Dani Alves"
+   },
+   {
+    "pos": "CB",
+    "no": "2",
+    "title": "Javi Navarro (footballer, born 1974)",
+    "text": "Javi Navarro"
+   },
+   {
+    "pos": "CB",
+    "no": "6",
+    "title": "Julien Escudé",
+    "text": "Julien Escudé"
+   },
+   {
+    "pos": "LB",
+    "no": "3",
+    "title": "David Castedo",
+    "text": "David Castedo"
+   },
+   {
+    "pos": "RM",
+    "no": "15",
+    "title": "Jesús Navas",
+    "text": "Jesús Navas"
+   },
+   {
+    "pos": "CM",
+    "no": "18",
+    "title": "José Luis Martí",
+    "text": "José Luis Martí"
+   },
+   {
+    "pos": "CM",
+    "no": "25",
+    "title": "Enzo Maresca",
+    "text": "Enzo Maresca"
+   },
+   {
+    "pos": "LM",
+    "no": "16",
+    "title": "Adriano (footballer, born 1984)",
+    "text": "Adriano"
+   },
+   {
+    "pos": "CF",
+    "no": "10",
+    "title": "Luís Fabiano",
+    "text": "Luís Fabiano"
+   },
+   {
+    "pos": "CF",
+    "no": "7",
+    "title": "Javier Saviola",
+    "text": "Javier Saviola"
+   }
+  ]
+ },
+ {
+  "page": "2010 UEFA Champions League final",
+  "id": "a",
+  "xi": [
+   {
+    "pos": "GK",
+    "no": "22",
+    "title": "Hans-Jörg Butt",
+    "text": "Hans-Jörg Butt"
+   },
+   {
+    "pos": "RB",
+    "no": "21",
+    "title": "Philipp Lahm",
+    "text": "Philipp Lahm"
+   },
+   {
+    "pos": "CB",
+    "no": "5",
+    "title": "Daniel Van Buyten",
+    "text": "Daniel Van Buyten"
+   },
+   {
+    "pos": "CB",
+    "no": "6",
+    "title": "Martín Demichelis",
+    "text": "Martín Demichelis"
+   },
+   {
+    "pos": "LB",
+    "no": "28",
+    "title": "Holger Badstuber",
+    "text": "Holger Badstuber"
+   },
+   {
+    "pos": "CM",
+    "no": "17",
+    "title": "Mark van Bommel",
+    "text": "Mark van Bommel"
+   },
+   {
+    "pos": "CM",
+    "no": "31",
+    "title": "Bastian Schweinsteiger",
+    "text": "Bastian Schweinsteiger"
+   },
+   {
+    "pos": "RW",
+    "no": "10",
+    "title": "Arjen Robben",
+    "text": "Arjen Robben"
+   },
+   {
+    "pos": "LW",
+    "no": "8",
+    "title": "Hamit Altıntop",
+    "text": "Hamit Altıntop"
+   },
+   {
+    "pos": "CF",
+    "no": "25",
+    "title": "Thomas Müller",
+    "text": "Thomas Müller"
+   },
+   {
+    "pos": "CF",
+    "no": "11",
+    "title": "Ivica Olić",
+    "text": "Ivica Olić"
+   }
+  ]
+ },
+ {
+  "page": "2010 UEFA Champions League final",
+  "id": "b",
+  "xi": [
+   {
+    "pos": "GK",
+    "no": "12",
+    "title": "Júlio César (football goalkeeper, born 1979)",
+    "text": "Júlio César"
+   },
+   {
+    "pos": "RB",
+    "no": "13",
+    "title": "Maicon (footballer, born 1981)",
+    "text": "Maicon"
+   },
+   {
+    "pos": "CB",
+    "no": "6",
+    "title": "Lúcio",
+    "text": "Lúcio"
+   },
+   {
+    "pos": "CB",
+    "no": "25",
+    "title": "Walter Samuel",
+    "text": "Walter Samuel"
+   },
+   {
+    "pos": "LB",
+    "no": "26",
+    "title": "Cristian Chivu",
+    "text": "Cristian Chivu"
+   },
+   {
+    "pos": "CM",
+    "no": "4",
+    "title": "Javier Zanetti",
+    "text": "Javier Zanetti"
+   },
+   {
+    "pos": "CM",
+    "no": "19",
+    "title": "Esteban Cambiasso",
+    "text": "Esteban Cambiasso"
+   },
+   {
+    "pos": "AM",
+    "no": "10",
+    "title": "Wesley Sneijder",
+    "text": "Wesley Sneijder"
+   },
+   {
+    "pos": "RF",
+    "no": "9",
+    "title": "Samuel Eto'o",
+    "text": "Samuel Eto'o"
+   },
+   {
+    "pos": "CF",
+    "no": "22",
+    "title": "Diego Milito",
+    "text": "Diego Milito"
+   },
+   {
+    "pos": "LF",
+    "no": "27",
+    "title": "Goran Pandev",
+    "text": "Goran Pandev"
+   }
+  ]
+ },
+ {
+  "page": "2010 UEFA Europa League final",
+  "id": "atleti10",
+  "xi": [
+   {
+    "pos": "GK",
+    "no": "43",
+    "title": "David de Gea",
+    "text": "David de Gea"
+   },
+   {
+    "pos": "RB",
+    "no": "17",
+    "title": "Tomáš Ujfaluši",
+    "text": "Tomáš Ujfaluši"
+   },
+   {
+    "pos": "CB",
+    "no": "21",
+    "title": "Luis Amaranto Perea",
+    "text": "Luis Perea"
+   },
+   {
+    "pos": "CB",
+    "no": "18",
+    "title": "Álvaro Domínguez (footballer, born 1989)",
+    "text": "Álvaro Domínguez"
+   },
+   {
+    "pos": "LB",
+    "no": "3",
+    "title": "Antonio López (footballer, born 1981)",
+    "text": "Antonio López"
+   },
+   {
+    "pos": "RM",
+    "no": "19",
+    "title": "José Antonio Reyes",
+    "text": "José Antonio Reyes"
+   },
+   {
+    "pos": "CM",
+    "no": "12",
+    "title": "Paulo Assunção",
+    "text": "Paulo Assunção"
+   },
+   {
+    "pos": "CM",
+    "no": "8",
+    "title": "Raúl García (footballer, born 1986)",
+    "text": "Raúl García"
+   },
+   {
+    "pos": "LM",
+    "no": "20",
+    "title": "Simão Sabrosa",
+    "text": "Simão"
+   },
+   {
+    "pos": "CF",
+    "no": "7",
+    "title": "Diego Forlán",
+    "text": "Diego Forlán"
+   },
+   {
+    "pos": "CF",
+    "no": "10",
+    "title": "Sergio Agüero",
+    "text": "Sergio Agüero"
+   }
+  ]
+ },
+ {
+  "page": "2010 UEFA Europa League final",
+  "id": "fulham10",
+  "xi": [
+   {
+    "pos": "GK",
+    "no": "1",
+    "title": "Mark Schwarzer",
+    "text": "Mark Schwarzer"
+   },
+   {
+    "pos": "RB",
+    "no": "6",
+    "title": "Chris Baird",
+    "text": "Chris Baird"
+   },
+   {
+    "pos": "CB",
+    "no": "18",
+    "title": "Aaron Hughes",
+    "text": "Aaron Hughes"
+   },
+   {
+    "pos": "CB",
+    "no": "5",
+    "title": "Brede Hangeland",
+    "text": "Brede Hangeland"
+   },
+   {
+    "pos": "LB",
+    "no": "3",
+    "title": "Paul Konchesky",
+    "text": "Paul Konchesky"
+   },
+   {
+    "pos": "RM",
+    "no": "16",
+    "title": "Damien Duff",
+    "text": "Damien Duff"
+   },
+   {
+    "pos": "CM",
+    "no": "20",
+    "title": "Dickson Etuhu",
+    "text": "Dickson Etuhu"
+   },
+   {
+    "pos": "CM",
+    "no": "13",
+    "title": "Danny Murphy (footballer, born 1977)",
+    "text": "Danny Murphy"
+   },
+   {
+    "pos": "LM",
+    "no": "29",
+    "title": "Simon Davies (footballer, born 1979)",
+    "text": "Simon Davies"
+   },
+   {
+    "pos": "AM",
+    "no": "11",
+    "title": "Zoltán Gera",
+    "text": "Zoltán Gera"
+   },
+   {
+    "pos": "CF",
+    "no": "25",
+    "title": "Bobby Zamora",
+    "text": "Bobby Zamora"
+   }
+  ]
+ },
+ {
+  "page": "2011 UEFA Champions League final",
+  "id": "a",
+  "xi": [
+   {
+    "pos": "GK",
+    "no": "1",
+    "title": "Víctor Valdés",
+    "text": "Víctor Valdés"
+   },
+   {
+    "pos": "RB",
+    "no": "2",
+    "title": "Dani Alves",
+    "text": "Dani Alves"
+   },
+   {
+    "pos": "CB",
+    "no": "14",
+    "title": "Javier Mascherano",
+    "text": "Javier Mascherano"
+   },
+   {
+    "pos": "CB",
+    "no": "3",
+    "title": "Gerard Piqué",
+    "text": "Gerard Piqué"
+   },
+   {
+    "pos": "LB",
+    "no": "22",
+    "title": "Eric Abidal",
+    "text": "Eric Abidal"
+   },
+   {
+    "pos": "DM",
+    "no": "16",
+    "title": "Sergio Busquets",
+    "text": "Sergio Busquets"
+   },
+   {
+    "pos": "CM",
+    "no": "6",
+    "title": "Xavi (footballer, born 1980)",
+    "text": "Xavi"
+   },
+   {
+    "pos": "CM",
+    "no": "8",
+    "title": "Andrés Iniesta",
+    "text": "Andrés Iniesta"
+   },
+   {
+    "pos": "RF",
+    "no": "7",
+    "title": "David Villa",
+    "text": "David Villa"
+   },
+   {
+    "pos": "CF",
+    "no": "10",
+    "title": "Lionel Messi",
+    "text": "Lionel Messi"
+   },
+   {
+    "pos": "LF",
+    "no": "17",
+    "title": "Pedro (footballer, born 1987)",
+    "text": "Pedro"
+   }
+  ]
+ },
+ {
+  "page": "2011 UEFA Champions League final",
+  "id": "b",
+  "xi": [
+   {
+    "pos": "GK",
+    "no": "1",
+    "title": "Edwin van der Sar",
+    "text": "Edwin van der Sar"
+   },
+   {
+    "pos": "RB",
+    "no": "20",
+    "title": "Fábio (footballer, born 1990)",
+    "text": "Fábio"
+   },
+   {
+    "pos": "CB",
+    "no": "5",
+    "title": "Rio Ferdinand",
+    "text": "Rio Ferdinand"
+   },
+   {
+    "pos": "CB",
+    "no": "15",
+    "title": "Nemanja Vidić",
+    "text": "Nemanja Vidić"
+   },
+   {
+    "pos": "LB",
+    "no": "3",
+    "title": "Patrice Evra",
+    "text": "Patrice Evra"
+   },
+   {
+    "pos": "RM",
+    "no": "25",
+    "title": "Antonio Valencia",
+    "text": "Antonio Valencia"
+   },
+   {
+    "pos": "CM",
+    "no": "16",
+    "title": "Michael Carrick",
+    "text": "Michael Carrick"
+   },
+   {
+    "pos": "CM",
+    "no": "11",
+    "title": "Ryan Giggs",
+    "text": "Ryan Giggs"
+   },
+   {
+    "pos": "LM",
+    "no": "13",
+    "title": "Park Ji-sung",
+    "text": "Park Ji-sung"
+   },
+   {
+    "pos": "SS",
+    "no": "10",
+    "title": "Wayne Rooney",
+    "text": "Wayne Rooney"
+   },
+   {
+    "pos": "CF",
+    "no": "14",
+    "title": "Javier Hernández",
+    "text": "Javier Hernández"
+   }
+  ]
+ },
+ {
+  "page": "2012 UEFA Champions League final",
+  "id": "a",
+  "xi": [
+   {
+    "pos": "GK",
+    "no": "1",
+    "title": "Manuel Neuer",
+    "text": "Manuel Neuer"
+   },
+   {
+    "pos": "RB",
+    "no": "21",
+    "title": "Philipp Lahm",
+    "text": "Philipp Lahm"
+   },
+   {
+    "pos": "CB",
+    "no": "17",
+    "title": "Jérôme Boateng",
+    "text": "Jérôme Boateng"
+   },
+   {
+    "pos": "CB",
+    "no": "44",
+    "title": "Anatoliy Tymoshchuk",
+    "text": "Anatoliy Tymoshchuk"
+   },
+   {
+    "pos": "LB",
+    "no": "26",
+    "title": "Diego Contento",
+    "text": "Diego Contento"
+   },
+   {
+    "pos": "DM",
+    "no": "31",
+    "title": "Bastian Schweinsteiger",
+    "text": "Bastian Schweinsteiger"
+   },
+   {
+    "pos": "DM",
+    "no": "39",
+    "title": "Toni Kroos",
+    "text": "Toni Kroos"
+   },
+   {
+    "pos": "RW",
+    "no": "10",
+    "title": "Arjen Robben",
+    "text": "Arjen Robben"
+   },
+   {
+    "pos": "AM",
+    "no": "25",
+    "title": "Thomas Müller",
+    "text": "Thomas Müller"
+   },
+   {
+    "pos": "LW",
+    "no": "7",
+    "title": "Franck Ribéry",
+    "text": "Franck Ribéry"
+   },
+   {
+    "pos": "CF",
+    "no": "33",
+    "title": "Mario Gómez",
+    "text": "Mario Gómez"
+   }
+  ]
+ },
+ {
+  "page": "2012 UEFA Champions League final",
+  "id": "b",
+  "xi": [
+   {
+    "pos": "GK",
+    "no": "1",
+    "title": "Petr Čech",
+    "text": "Petr Čech"
+   },
+   {
+    "pos": "RB",
+    "no": "17",
+    "title": "José Bosingwa",
+    "text": "José Bosingwa"
+   },
+   {
+    "pos": "CB",
+    "no": "4",
+    "title": "David Luiz",
+    "text": "David Luiz"
+   },
+   {
+    "pos": "CB",
+    "no": "24",
+    "title": "Gary Cahill",
+    "text": "Gary Cahill"
+   },
+   {
+    "pos": "LB",
+    "no": "3",
+    "title": "Ashley Cole",
+    "text": "Ashley Cole"
+   },
+   {
+    "pos": "DM",
+    "no": "12",
+    "title": "Mikel John Obi",
+    "text": "Mikel John Obi"
+   },
+   {
+    "pos": "CM",
+    "no": "8",
+    "title": "Frank Lampard",
+    "text": "Frank Lampard"
+   },
+   {
+    "pos": "RW",
+    "no": "21",
+    "title": "Salomon Kalou",
+    "text": "Salomon Kalou"
+   },
+   {
+    "pos": "AM",
+    "no": "10",
+    "title": "Juan Mata",
+    "text": "Juan Mata"
+   },
+   {
+    "pos": "LW",
+    "no": "34",
+    "title": "Ryan Bertrand",
+    "text": "Ryan Bertrand"
+   },
+   {
+    "pos": "CF",
+    "no": "11",
+    "title": "Didier Drogba",
+    "text": "Didier Drogba"
+   }
+  ]
+ },
+ {
+  "page": "2013 UEFA Champions League final",
+  "id": "dort13",
+  "xi": [
+   {
+    "pos": "GK",
+    "no": "1",
+    "title": "Roman Weidenfeller",
+    "text": "Roman Weidenfeller"
+   },
+   {
+    "pos": "RB",
+    "no": "26",
+    "title": "Łukasz Piszczek",
+    "text": "Łukasz Piszczek"
+   },
+   {
+    "pos": "CB",
+    "no": "4",
+    "title": "Neven Subotić",
+    "text": "Neven Subotić"
+   },
+   {
+    "pos": "CB",
+    "no": "15",
+    "title": "Mats Hummels",
+    "text": "Mats Hummels"
+   },
+   {
+    "pos": "LB",
+    "no": "29",
+    "title": "Marcel Schmelzer",
+    "text": "Marcel Schmelzer"
+   },
+   {
+    "pos": "CM",
+    "no": "6",
+    "title": "Sven Bender",
+    "text": "Sven Bender"
+   },
+   {
+    "pos": "CM",
+    "no": "8",
+    "title": "İlkay Gündoğan",
+    "text": "İlkay Gündoğan"
+   },
+   {
+    "pos": "RW",
+    "no": "16",
+    "title": "Jakub Błaszczykowski",
+    "text": "Jakub Błaszczykowski"
+   },
+   {
+    "pos": "AM",
+    "no": "11",
+    "title": "Marco Reus",
+    "text": "Marco Reus"
+   },
+   {
+    "pos": "LW",
+    "no": "19",
+    "title": "Kevin Großkreutz",
+    "text": "Kevin Großkreutz"
+   },
+   {
+    "pos": "CF",
+    "no": "9",
+    "title": "Robert Lewandowski",
+    "text": "Robert Lewandowski"
+   }
+  ]
+ },
+ {
+  "page": "2013 UEFA Champions League final",
+  "id": "bayern13",
+  "xi": [
+   {
+    "pos": "GK",
+    "no": "1",
+    "title": "Manuel Neuer",
+    "text": "Manuel Neuer"
+   },
+   {
+    "pos": "RB",
+    "no": "21",
+    "title": "Philipp Lahm",
+    "text": "Philipp Lahm"
+   },
+   {
+    "pos": "CB",
+    "no": "17",
+    "title": "Jérôme Boateng",
+    "text": "Jérôme Boateng"
+   },
+   {
+    "pos": "CB",
+    "no": "4",
+    "title": "Dante (footballer)",
+    "text": "Dante"
+   },
+   {
+    "pos": "LB",
+    "no": "27",
+    "title": "David Alaba",
+    "text": "David Alaba"
+   },
+   {
+    "pos": "CM",
+    "no": "8",
+    "title": "Javi Martínez",
+    "text": "Javi Martínez"
+   },
+   {
+    "pos": "CM",
+    "no": "31",
+    "title": "Bastian Schweinsteiger",
+    "text": "Bastian Schweinsteiger"
+   },
+   {
+    "pos": "RW",
+    "no": "10",
+    "title": "Arjen Robben",
+    "text": "Arjen Robben"
+   },
+   {
+    "pos": "AM",
+    "no": "25",
+    "title": "Thomas Müller",
+    "text": "Thomas Müller"
+   },
+   {
+    "pos": "LW",
+    "no": "7",
+    "title": "Franck Ribéry",
+    "text": "Franck Ribéry"
+   },
+   {
+    "pos": "CF",
+    "no": "9",
+    "title": "Mario Mandžukić",
+    "text": "Mario Mandžukić"
+   }
+  ]
+ },
+ {
+  "page": "2010 FIFA Club World Cup final",
+  "id": "mazembe10",
+  "xi": [
+   {
+    "pos": "GK",
+    "no": "1",
+    "title": "Robert Kidiaba",
+    "text": "Robert Kidiaba"
+   },
+   {
+    "pos": "RB",
+    "no": "4",
+    "title": "Eric Nkulukuta",
+    "text": "Eric Nkulukuta"
+   },
+   {
+    "pos": "CB",
+    "no": "13",
+    "title": "Mbenza Bedi",
+    "text": "Mbenza Bedi"
+   },
+   {
+    "pos": "CB",
+    "no": "20",
+    "title": "Mihayo Kazembe",
+    "text": "Mihayo Kazembe"
+   },
+   {
+    "pos": "LB",
+    "no": "3",
+    "title": "Jean Kasusula",
+    "text": "Jean Kasusula"
+   },
+   {
+    "pos": "CM",
+    "no": "2",
+    "title": "Joël Kimwaki",
+    "text": "Joël Kimwaki"
+   },
+   {
+    "pos": "CM",
+    "no": "24",
+    "title": "Narcisse Ekanga",
+    "text": "Narcisse Ekanga"
+   },
+   {
+    "pos": "RW",
+    "no": "11",
+    "title": "Patou Kabangu",
+    "text": "Patou Kabangu"
+   },
+   {
+    "pos": "AM",
+    "no": "10",
+    "title": "Given Singuluma",
+    "text": "Given Singuluma"
+   },
+   {
+    "pos": "LW",
+    "no": "27",
+    "title": "Ngandu Kasongo",
+    "text": "Ngandu Kasongo"
+   },
+   {
+    "pos": "CF",
+    "no": "15",
+    "title": "Dioko Kaluyituka",
+    "text": "Dioko Kaluyituka"
+   }
+  ]
+ },
+ {
+  "page": "2010 FIFA Club World Cup final",
+  "id": "interc10",
+  "xi": [
+   {
+    "pos": "GK",
+    "no": "1",
+    "title": "Júlio César (football goalkeeper, born 1979)",
+    "text": "Júlio César"
+   },
+   {
+    "pos": "CB",
+    "no": "2",
+    "title": "Iván Córdoba",
+    "text": "Iván Córdoba"
+   },
+   {
+    "pos": "CB",
+    "no": "6",
+    "title": "Lúcio",
+    "text": "Lúcio"
+   },
+   {
+    "pos": "CB",
+    "no": "26",
+    "title": "Cristian Chivu",
+    "text": "Cristian Chivu"
+   },
+   {
+    "pos": "RM",
+    "no": "13",
+    "title": "Maicon (footballer, born 1981)",
+    "text": "Maicon"
+   },
+   {
+    "pos": "CM",
+    "no": "19",
+    "title": "Esteban Cambiasso",
+    "text": "Esteban Cambiasso"
+   },
+   {
+    "pos": "CM",
+    "no": "8",
+    "title": "Thiago Motta",
+    "text": "Thiago Motta"
+   },
+   {
+    "pos": "LM",
+    "no": "4",
+    "title": "Javier Zanetti",
+    "text": "Javier Zanetti"
+   },
+   {
+    "pos": "AM",
+    "no": "27",
+    "title": "Goran Pandev",
+    "text": "Goran Pandev"
+   },
+   {
+    "pos": "CF",
+    "no": "22",
+    "title": "Diego Milito",
+    "text": "Diego Milito"
+   },
+   {
+    "pos": "CF",
+    "no": "9",
+    "title": "Samuel Eto'o",
+    "text": "Samuel Eto'o"
+   }
+  ]
+ },
+ {
+  "page": "2014 UEFA Champions League final",
+  "id": "real14",
+  "xi": [
+   {
+    "pos": "GK",
+    "no": "1",
+    "title": "Iker Casillas",
+    "text": "Iker Casillas"
+   },
+   {
+    "pos": "RB",
+    "no": "15",
+    "title": "Dani Carvajal",
+    "text": "Dani Carvajal"
+   },
+   {
+    "pos": "CB",
+    "no": "2",
+    "title": "Raphaël Varane",
+    "text": "Raphaël Varane"
+   },
+   {
+    "pos": "CB",
+    "no": "4",
+    "title": "Sergio Ramos",
+    "text": "Sergio Ramos"
+   },
+   {
+    "pos": "LB",
+    "no": "5",
+    "title": "Fábio Coentrão",
+    "text": "Fábio Coentrão"
+   },
+   {
+    "pos": "RM",
+    "no": "19",
+    "title": "Luka Modrić",
+    "text": "Luka Modrić"
+   },
+   {
+    "pos": "CM",
+    "no": "6",
+    "title": "Sami Khedira",
+    "text": "Sami Khedira"
+   },
+   {
+    "pos": "LM",
+    "no": "22",
+    "title": "Ángel Di María",
+    "text": "Ángel Di María"
+   },
+   {
+    "pos": "RF",
+    "no": "11",
+    "title": "Gareth Bale",
+    "text": "Gareth Bale"
+   },
+   {
+    "pos": "CF",
+    "no": "9",
+    "title": "Karim Benzema",
+    "text": "Karim Benzema"
+   },
+   {
+    "pos": "LF",
+    "no": "7",
+    "title": "Cristiano Ronaldo",
+    "text": "Cristiano Ronaldo"
+   }
+  ]
+ },
+ {
+  "page": "2014 UEFA Champions League final",
+  "id": "atleti14",
+  "xi": [
+   {
+    "pos": "GK",
+    "no": "13",
+    "title": "Thibaut Courtois",
+    "text": "Thibaut Courtois"
+   },
+   {
+    "pos": "RB",
+    "no": "20",
+    "title": "Juanfran (footballer, born 1985)",
+    "text": "Juanfran"
+   },
+   {
+    "pos": "CB",
+    "no": "23",
+    "title": "Miranda (footballer, born 1984)",
+    "text": "Miranda"
+   },
+   {
+    "pos": "CB",
+    "no": "2",
+    "title": "Diego Godín",
+    "text": "Diego Godín"
+   },
+   {
+    "pos": "LB",
+    "no": "3",
+    "title": "Filipe Luís",
+    "text": "Filipe Luís"
+   },
+   {
+    "pos": "RM",
+    "no": "8",
+    "title": "Raúl García (footballer, born 1986)",
+    "text": "Raúl García"
+   },
+   {
+    "pos": "CM",
+    "no": "5",
+    "title": "Tiago Mendes",
+    "text": "Tiago"
+   },
+   {
+    "pos": "CM",
+    "no": "14",
+    "title": "Gabi (footballer, born 1983)",
+    "text": "Gabi"
+   },
+   {
+    "pos": "LM",
+    "no": "6",
+    "title": "Koke (footballer, born 1992)",
+    "text": "Koke"
+   },
+   {
+    "pos": "CF",
+    "no": "19",
+    "title": "Diego Costa",
+    "text": "Diego Costa"
+   },
+   {
+    "pos": "CF",
+    "no": "9",
+    "title": "David Villa",
+    "text": "David Villa"
+   }
+  ]
+ },
+ {
+  "page": "2015 UEFA Champions League final",
+  "id": "juve15",
+  "xi": [
+   {
+    "pos": "GK",
+    "no": "1",
+    "title": "Gianluigi Buffon",
+    "text": "Gianluigi Buffon"
+   },
+   {
+    "pos": "RB",
+    "no": "26",
+    "title": "Stephan Lichtsteiner",
+    "text": "Stephan Lichtsteiner"
+   },
+   {
+    "pos": "CB",
+    "no": "15",
+    "title": "Andrea Barzagli",
+    "text": "Andrea Barzagli"
+   },
+   {
+    "pos": "CB",
+    "no": "19",
+    "title": "Leonardo Bonucci",
+    "text": "Leonardo Bonucci"
+   },
+   {
+    "pos": "LB",
+    "no": "33",
+    "title": "Patrice Evra",
+    "text": "Patrice Evra"
+   },
+   {
+    "pos": "DM",
+    "no": "21",
+    "title": "Andrea Pirlo",
+    "text": "Andrea Pirlo"
+   },
+   {
+    "pos": "CM",
+    "no": "8",
+    "title": "Claudio Marchisio",
+    "text": "Claudio Marchisio"
+   },
+   {
+    "pos": "CM",
+    "no": "6",
+    "title": "Paul Pogba",
+    "text": "Paul Pogba"
+   },
+   {
+    "pos": "AM",
+    "no": "23",
+    "title": "Arturo Vidal",
+    "text": "Arturo Vidal"
+   },
+   {
+    "pos": "CF",
+    "no": "10",
+    "title": "Carlos Tevez",
+    "text": "Carlos Tevez"
+   },
+   {
+    "pos": "CF",
+    "no": "9",
+    "title": "Álvaro Morata",
+    "text": "Álvaro Morata"
+   }
+  ]
+ },
+ {
+  "page": "2015 UEFA Champions League final",
+  "id": "barca15",
+  "xi": [
+   {
+    "pos": "GK",
+    "no": "1",
+    "title": "Marc-André ter Stegen",
+    "text": "Marc-André ter Stegen"
+   },
+   {
+    "pos": "RB",
+    "no": "22",
+    "title": "Dani Alves",
+    "text": "Dani Alves"
+   },
+   {
+    "pos": "CB",
+    "no": "3",
+    "title": "Gerard Piqué",
+    "text": "Gerard Piqué"
+   },
+   {
+    "pos": "CB",
+    "no": "14",
+    "title": "Javier Mascherano",
+    "text": "Javier Mascherano"
+   },
+   {
+    "pos": "LB",
+    "no": "18",
+    "title": "Jordi Alba",
+    "text": "Jordi Alba"
+   },
+   {
+    "pos": "CM",
+    "no": "4",
+    "title": "Ivan Rakitić",
+    "text": "Ivan Rakitić"
+   },
+   {
+    "pos": "CM",
+    "no": "5",
+    "title": "Sergio Busquets",
+    "text": "Sergio Busquets"
+   },
+   {
+    "pos": "CM",
+    "no": "8",
+    "title": "Andrés Iniesta",
+    "text": "Andrés Iniesta"
+   },
+   {
+    "pos": "RF",
+    "no": "10",
+    "title": "Lionel Messi",
+    "text": "Lionel Messi"
+   },
+   {
+    "pos": "CF",
+    "no": "9",
+    "title": "Luis Suárez (Uruguayan footballer)",
+    "text": "Luis Suárez"
+   },
+   {
+    "pos": "LF",
+    "no": "11",
+    "title": "Neymar",
+    "text": "Neymar"
+   }
+  ]
+ },
+ {
+  "page": "2013 FIFA Club World Cup final",
+  "id": "bayernc13",
+  "xi": [
+   {
+    "pos": "GK",
+    "no": "1",
+    "title": "Manuel Neuer",
+    "text": "Manuel Neuer"
+   },
+   {
+    "pos": "RB",
+    "no": "13",
+    "title": "Rafinha (footballer, born 1985)",
+    "text": "Rafinha"
+   },
+   {
+    "pos": "CB",
+    "no": "17",
+    "title": "Jérôme Boateng",
+    "text": "Jérôme Boateng"
+   },
+   {
+    "pos": "CB",
+    "no": "4",
+    "title": "Dante (footballer)",
+    "text": "Dante"
+   },
+   {
+    "pos": "LB",
+    "no": "27",
+    "title": "David Alaba",
+    "text": "David Alaba"
+   },
+   {
+    "pos": "DM",
+    "no": "21",
+    "title": "Philipp Lahm",
+    "text": "Philipp Lahm"
+   },
+   {
+    "pos": "RM",
+    "no": "11",
+    "title": "Xherdan Shaqiri",
+    "text": "Xherdan Shaqiri"
+   },
+   {
+    "pos": "CM",
+    "no": "6",
+    "title": "Thiago Alcântara",
+    "text": "Thiago"
+   },
+   {
+    "pos": "CM",
+    "no": "39",
+    "title": "Toni Kroos",
+    "text": "Toni Kroos"
+   },
+   {
+    "pos": "LM",
+    "no": "7",
+    "title": "Franck Ribéry",
+    "text": "Franck Ribéry"
+   },
+   {
+    "pos": "CF",
+    "no": "25",
+    "title": "Thomas Müller",
+    "text": "Thomas Müller"
+   }
+  ]
+ },
+ {
+  "page": "2013 FIFA Club World Cup final",
+  "id": "raja13",
+  "xi": [
+   {
+    "pos": "GK",
+    "no": "61",
+    "title": "Khalid Askri",
+    "text": "Khalid Askri"
+   },
+   {
+    "pos": "RB",
+    "no": "3",
+    "title": "Zakaria El Hachimi",
+    "text": "Zakaria El Hachimi"
+   },
+   {
+    "pos": "CB",
+    "no": "27",
+    "title": "Ismail Benlamalem",
+    "text": "Ismail Benlamalem"
+   },
+   {
+    "pos": "CB",
+    "no": "16",
+    "title": "Mohamed Oulhaj",
+    "text": "Mohamed Oulhaj"
+   },
+   {
+    "pos": "LB",
+    "no": "21",
+    "title": "Adil Kerrouchy",
+    "text": "Adil Kerrouchy"
+   },
+   {
+    "pos": "CM",
+    "no": "99",
+    "title": "Issam Erraki",
+    "text": "Issam Erraki"
+   },
+   {
+    "pos": "CM",
+    "no": "28",
+    "title": "Kouko Guehi",
+    "text": "Kouko Guehi"
+   },
+   {
+    "pos": "RW",
+    "no": "5",
+    "title": "Mouhcine Moutouali",
+    "text": "Mouhcine Moutouali"
+   },
+   {
+    "pos": "AM",
+    "no": "8",
+    "title": "Chemseddine Chtibi",
+    "text": "Chemseddine Chtibi"
+   },
+   {
+    "pos": "LW",
+    "no": "18",
+    "title": "Abdelilah Hafidi",
+    "text": "Abdelilah Hafidi"
+   },
+   {
+    "pos": "CF",
+    "no": "20",
+    "title": "Mouhcine Iajour",
+    "text": "Mouhcine Iajour"
+   }
+  ]
+ },
+ {
+  "page": "2018 UEFA Champions League final",
+  "id": "real18",
+  "xi": [
+   {
+    "pos": "GK",
+    "no": "1",
+    "title": "Keylor Navas",
+    "text": "Keylor Navas"
+   },
+   {
+    "pos": "RB",
+    "no": "2",
+    "title": "Dani Carvajal",
+    "text": "Dani Carvajal"
+   },
+   {
+    "pos": "CB",
+    "no": "5",
+    "title": "Raphaël Varane",
+    "text": "Raphaël Varane"
+   },
+   {
+    "pos": "CB",
+    "no": "4",
+    "title": "Sergio Ramos",
+    "text": "Sergio Ramos"
+   },
+   {
+    "pos": "LB",
+    "no": "12",
+    "title": "Marcelo (footballer, born 1988)",
+    "text": "Marcelo"
+   },
+   {
+    "pos": "DM",
+    "no": "14",
+    "title": "Casemiro",
+    "text": "Casemiro"
+   },
+   {
+    "pos": "CM",
+    "no": "10",
+    "title": "Luka Modrić",
+    "text": "Luka Modrić"
+   },
+   {
+    "pos": "CM",
+    "no": "8",
+    "title": "Toni Kroos",
+    "text": "Toni Kroos"
+   },
+   {
+    "pos": "AM",
+    "no": "22",
+    "title": "Isco",
+    "text": "Isco"
+   },
+   {
+    "pos": "CF",
+    "no": "9",
+    "title": "Karim Benzema",
+    "text": "Karim Benzema"
+   },
+   {
+    "pos": "CF",
+    "no": "7",
+    "title": "Cristiano Ronaldo",
+    "text": "Cristiano Ronaldo"
+   }
+  ]
+ },
+ {
+  "page": "2018 UEFA Champions League final",
+  "id": "liv18",
+  "xi": [
+   {
+    "pos": "GK",
+    "no": "1",
+    "title": "Loris Karius",
+    "text": "Loris Karius"
+   },
+   {
+    "pos": "RB",
+    "no": "66",
+    "title": "Trent Alexander-Arnold",
+    "text": "Trent Alexander-Arnold"
+   },
+   {
+    "pos": "CB",
+    "no": "6",
+    "title": "Dejan Lovren",
+    "text": "Dejan Lovren"
+   },
+   {
+    "pos": "CB",
+    "no": "4",
+    "title": "Virgil van Dijk",
+    "text": "Virgil van Dijk"
+   },
+   {
+    "pos": "LB",
+    "no": "26",
+    "title": "Andy Robertson",
+    "text": "Andy Robertson"
+   },
+   {
+    "pos": "CM",
+    "no": "7",
+    "title": "James Milner",
+    "text": "James Milner"
+   },
+   {
+    "pos": "CM",
+    "no": "14",
+    "title": "Jordan Henderson",
+    "text": "Jordan Henderson"
+   },
+   {
+    "pos": "CM",
+    "no": "5",
+    "title": "Georginio Wijnaldum",
+    "text": "Georginio Wijnaldum"
+   },
+   {
+    "pos": "RF",
+    "no": "11",
+    "title": "Mohamed Salah",
+    "text": "Mohamed Salah"
+   },
+   {
+    "pos": "CF",
+    "no": "9",
+    "title": "Roberto Firmino",
+    "text": "Roberto Firmino"
+   },
+   {
+    "pos": "LF",
+    "no": "19",
+    "title": "Sadio Mané",
+    "text": "Sadio Mané"
+   }
+  ]
+ },
+ {
+  "page": "2019 UEFA Champions League final",
+  "id": "tott19",
+  "xi": [
+   {
+    "pos": "GK",
+    "no": "1",
+    "title": "Hugo Lloris",
+    "text": "Hugo Lloris"
+   },
+   {
+    "pos": "RB",
+    "no": "2",
+    "title": "Kieran Trippier",
+    "text": "Kieran Trippier"
+   },
+   {
+    "pos": "CB",
+    "no": "4",
+    "title": "Toby Alderweireld",
+    "text": "Toby Alderweireld"
+   },
+   {
+    "pos": "CB",
+    "no": "5",
+    "title": "Jan Vertonghen",
+    "text": "Jan Vertonghen"
+   },
+   {
+    "pos": "LB",
+    "no": "3",
+    "title": "Danny Rose (footballer, born 1990)",
+    "text": "Danny Rose"
+   },
+   {
+    "pos": "CM",
+    "no": "17",
+    "title": "Moussa Sissoko",
+    "text": "Moussa Sissoko"
+   },
+   {
+    "pos": "CM",
+    "no": "8",
+    "title": "Harry Winks",
+    "text": "Harry Winks"
+   },
+   {
+    "pos": "RW",
+    "no": "20",
+    "title": "Dele Alli",
+    "text": "Dele Alli"
+   },
+   {
+    "pos": "AM",
+    "no": "23",
+    "title": "Christian Eriksen",
+    "text": "Christian Eriksen"
+   },
+   {
+    "pos": "LW",
+    "no": "7",
+    "title": "Son Heung-min",
+    "text": "Son Heung-min"
+   },
+   {
+    "pos": "CF",
+    "no": "10",
+    "title": "Harry Kane",
+    "text": "Harry Kane"
+   }
+  ]
+ },
+ {
+  "page": "2019 UEFA Champions League final",
+  "id": "liv19",
+  "xi": [
+   {
+    "pos": "GK",
+    "no": "13",
+    "title": "Alisson Becker",
+    "text": "Alisson"
+   },
+   {
+    "pos": "RB",
+    "no": "66",
+    "title": "Trent Alexander-Arnold",
+    "text": "Trent Alexander-Arnold"
+   },
+   {
+    "pos": "CB",
+    "no": "32",
+    "title": "Joël Matip",
+    "text": "Joël Matip"
+   },
+   {
+    "pos": "CB",
+    "no": "4",
+    "title": "Virgil van Dijk",
+    "text": "Virgil van Dijk"
+   },
+   {
+    "pos": "LB",
+    "no": "26",
+    "title": "Andy Robertson",
+    "text": "Andy Robertson"
+   },
+   {
+    "pos": "CM",
+    "no": "14",
+    "title": "Jordan Henderson",
+    "text": "Jordan Henderson"
+   },
+   {
+    "pos": "CM",
+    "no": "3",
+    "title": "Fabinho (footballer, born 1993)",
+    "text": "Fabinho"
+   },
+   {
+    "pos": "CM",
+    "no": "5",
+    "title": "Georginio Wijnaldum",
+    "text": "Georginio Wijnaldum"
+   },
+   {
+    "pos": "RF",
+    "no": "11",
+    "title": "Mohamed Salah",
+    "text": "Mohamed Salah"
+   },
+   {
+    "pos": "CF",
+    "no": "9",
+    "title": "Roberto Firmino",
+    "text": "Roberto Firmino"
+   },
+   {
+    "pos": "LF",
+    "no": "10",
+    "title": "Sadio Mané",
+    "text": "Sadio Mané"
+   }
+  ]
+ },
+ {
+  "page": "2017 CAF Champions League final",
+  "id": "ahly17",
+  "xi": [
+   {
+    "pos": "GK",
+    "no": "1",
+    "title": "Sherif Ekramy",
+    "text": "Sherif Ekramy"
+   },
+   {
+    "pos": "RB",
+    "no": "24",
+    "title": "Ahmed Fathy",
+    "text": "Ahmed Fathy"
+   },
+   {
+    "pos": "CB",
+    "no": "20",
+    "title": "Saad Samir",
+    "text": "Saad Samir"
+   },
+   {
+    "pos": "CB",
+    "no": "23",
+    "title": "Mohamed Naguib (footballer)",
+    "text": "Mohamed Naguib"
+   },
+   {
+    "pos": "LB",
+    "no": "21",
+    "title": "Ali Maâloul",
+    "text": "Ali Maâloul"
+   },
+   {
+    "pos": "CM",
+    "no": "17",
+    "title": "Amr El Solia",
+    "text": "Amr El Solia"
+   },
+   {
+    "pos": "CM",
+    "no": "3",
+    "title": "Ramy Rabia",
+    "text": "Ramy Rabia"
+   },
+   {
+    "pos": "RW",
+    "no": "8",
+    "title": "Moamen Zakaria",
+    "text": "Moamen Zakaria"
+   },
+   {
+    "pos": "AM",
+    "no": "19",
+    "title": "Abdallah El Said",
+    "text": "Abdallah El Said"
+   },
+   {
+    "pos": "LW",
+    "no": "28",
+    "title": "Junior Ajayi",
+    "text": "Junior Ajayi"
+   },
+   {
+    "pos": "CF",
+    "no": "12",
+    "title": "Walid Azaro",
+    "text": "Walid Azaro"
+   }
+  ]
+ },
+ {
+  "page": "2017 CAF Champions League final",
+  "id": "wydad17",
+  "xi": [
+   {
+    "pos": "GK",
+    "no": "22",
+    "title": "Zouhair Laaroubi",
+    "text": "Zouhair Laaroubi"
+   },
+   {
+    "pos": "RB",
+    "no": "28",
+    "title": "Abdelatif Noussir",
+    "text": "Abdelatif Noussir"
+   },
+   {
+    "pos": "CB",
+    "no": "13",
+    "title": "Youssef Rabeh",
+    "text": "Youssef Rabeh"
+   },
+   {
+    "pos": "CB",
+    "no": "25",
+    "title": "Mohamed Ouattara",
+    "text": "Mohamed Ouattara"
+   },
+   {
+    "pos": "LB",
+    "no": "8",
+    "title": "Badr Gaddarine",
+    "text": "Badr Gaddarine"
+   },
+   {
+    "pos": "DM",
+    "no": "6",
+    "title": "Sam Mahoney",
+    "text": "Sam Mahoney"
+   },
+   {
+    "pos": "RM",
+    "no": "7",
+    "title": "Mohamed Ounajem",
+    "text": "Mohamed Ounajem"
+   },
+   {
+    "pos": "CM",
+    "no": "18",
+    "title": "Walid El Karti",
+    "text": "Walid El Karti"
+   },
+   {
+    "pos": "CM",
+    "no": "4",
+    "title": "Salaheddine Saidi",
+    "text": "Salaheddine Saidi"
+   },
+   {
+    "pos": "LM",
+    "no": "11",
+    "title": "Ismail Haddad",
+    "text": "Ismail Haddad"
+   },
+   {
+    "pos": "CF",
+    "no": "17",
+    "title": "Achraf Bencharki",
+    "text": "Achraf Bencharki"
+   }
+  ]
+ },
+ {
+  "page": "2020 UEFA Champions League final",
+  "id": "psg20",
+  "xi": [
+   {
+    "pos": "GK",
+    "no": "1",
+    "title": "Keylor Navas",
+    "text": "Keylor Navas"
+   },
+   {
+    "pos": "RB",
+    "no": "4",
+    "title": "Thilo Kehrer",
+    "text": "Thilo Kehrer"
+   },
+   {
+    "pos": "CB",
+    "no": "2",
+    "title": "Thiago Silva",
+    "text": "Thiago Silva"
+   },
+   {
+    "pos": "CB",
+    "no": "3",
+    "title": "Presnel Kimpembe",
+    "text": "Presnel Kimpembe"
+   },
+   {
+    "pos": "LB",
+    "no": "14",
+    "title": "Juan Bernat",
+    "text": "Juan Bernat"
+   },
+   {
+    "pos": "CM",
+    "no": "21",
+    "title": "Ander Herrera",
+    "text": "Ander Herrera"
+   },
+   {
+    "pos": "CM",
+    "no": "5",
+    "title": "Marquinhos",
+    "text": "Marquinhos"
+   },
+   {
+    "pos": "CM",
+    "no": "8",
+    "title": "Leandro Paredes",
+    "text": "Leandro Paredes"
+   },
+   {
+    "pos": "RF",
+    "no": "11",
+    "title": "Ángel Di María",
+    "text": "Ángel Di María"
+   },
+   {
+    "pos": "CF",
+    "no": "7",
+    "title": "Kylian Mbappé",
+    "text": "Kylian Mbappé"
+   },
+   {
+    "pos": "LF",
+    "no": "10",
+    "title": "Neymar",
+    "text": "Neymar"
+   }
+  ]
+ },
+ {
+  "page": "2020 UEFA Champions League final",
+  "id": "bayern20",
+  "xi": [
+   {
+    "pos": "GK",
+    "no": "1",
+    "title": "Manuel Neuer",
+    "text": "Manuel Neuer"
+   },
+   {
+    "pos": "RB",
+    "no": "32",
+    "title": "Joshua Kimmich",
+    "text": "Joshua Kimmich"
+   },
+   {
+    "pos": "CB",
+    "no": "17",
+    "title": "Jérôme Boateng",
+    "text": "Jérôme Boateng"
+   },
+   {
+    "pos": "CB",
+    "no": "27",
+    "title": "David Alaba",
+    "text": "David Alaba"
+   },
+   {
+    "pos": "LB",
+    "no": "19",
+    "title": "Alphonso Davies",
+    "text": "Alphonso Davies"
+   },
+   {
+    "pos": "CM",
+    "no": "6",
+    "title": "Thiago Alcântara",
+    "text": "Thiago"
+   },
+   {
+    "pos": "CM",
+    "no": "18",
+    "title": "Leon Goretzka",
+    "text": "Leon Goretzka"
+   },
+   {
+    "pos": "RW",
+    "no": "22",
+    "title": "Serge Gnabry",
+    "text": "Serge Gnabry"
+   },
+   {
+    "pos": "AM",
+    "no": "25",
+    "title": "Thomas Müller",
+    "text": "Thomas Müller"
+   },
+   {
+    "pos": "LW",
+    "no": "29",
+    "title": "Kingsley Coman",
+    "text": "Kingsley Coman"
+   },
+   {
+    "pos": "CF",
+    "no": "9",
+    "title": "Robert Lewandowski",
+    "text": "Robert Lewandowski"
+   }
+  ]
+ },
+ {
+  "page": "2020 CAF Champions League final",
+  "id": "zamalek20",
+  "xi": [
+   {
+    "pos": "GK",
+    "no": "1",
+    "title": "Mohamed Abou Gabal",
+    "text": "Mohamed Abou Gabal"
+   },
+   {
+    "pos": "RB",
+    "no": "14",
+    "title": "Ahmed Eid (footballer, born 2001)",
+    "text": "Ahmed Eid"
+   },
+   {
+    "pos": "CB",
+    "no": "5",
+    "title": "Mohamed Abdel Ghani",
+    "text": "Mohamed Abdel Ghani"
+   },
+   {
+    "pos": "CB",
+    "no": "4",
+    "title": "Mahmoud Alaa",
+    "text": "Mahmoud Alaa"
+   },
+   {
+    "pos": "LB",
+    "no": "23",
+    "title": "Islam Gaber",
+    "text": "Islam Gaber"
+   },
+   {
+    "pos": "CM",
+    "no": "3",
+    "title": "Tarek Hamed",
+    "text": "Tarek Hamed"
+   },
+   {
+    "pos": "CM",
+    "no": "13",
+    "title": "Ferjani Sassi",
+    "text": "Ferjani Sassi"
+   },
+   {
+    "pos": "RW",
+    "no": "25",
+    "title": "Ahmed Sayed",
+    "text": "Ahmed \"Zizo\" Sayed"
+   },
+   {
+    "pos": "AM",
+    "no": "10",
+    "title": "Shikabala",
+    "text": "Mahmoud Shikabala"
+   },
+   {
+    "pos": "LW",
+    "no": "20",
+    "title": "Achraf Bencharki",
+    "text": "Achraf Bencharki"
+   },
+   {
+    "pos": "CF",
+    "no": "15",
+    "title": "Mostafa Mohamed (footballer)",
+    "text": "Mostafa Mohamed"
+   }
+  ]
+ },
+ {
+  "page": "2020 CAF Champions League final",
+  "id": "ahly20",
+  "xi": [
+   {
+    "pos": "GK",
+    "no": "16",
+    "title": "Mohamed El Shenawy",
+    "text": "Mohamed El Shenawy"
+   },
+   {
+    "pos": "RB",
+    "no": "30",
+    "title": "Mohamed Hany",
+    "text": "Mohamed Hany"
+   },
+   {
+    "pos": "CB",
+    "no": "6",
+    "title": "Yasser Ibrahim",
+    "text": "Yasser Ibrahim"
+   },
+   {
+    "pos": "CB",
+    "no": "12",
+    "title": "Ayman Ashraf",
+    "text": "Ayman Ashraf"
+   },
+   {
+    "pos": "LB",
+    "no": "21",
+    "title": "Ali Maâloul",
+    "text": "Ali Maâloul"
+   },
+   {
+    "pos": "CM",
+    "no": "17",
+    "title": "Amr El Solia",
+    "text": "Amr El Solia"
+   },
+   {
+    "pos": "CM",
+    "no": "8",
+    "title": "Hamdy Fathy",
+    "text": "Hamdy Fathy"
+   },
+   {
+    "pos": "RW",
+    "no": "14",
+    "title": "Hussein El Shahat",
+    "text": "Hussein El Shahat"
+   },
+   {
+    "pos": "AM",
+    "no": "19",
+    "title": "Mohamed Magdy",
+    "text": "Mohamed \"Afsha\" Magdy"
+   },
+   {
+    "pos": "LW",
+    "no": "28",
+    "title": "Junior Ajayi",
+    "text": "Junior Ajayi"
+   },
+   {
+    "pos": "CF",
+    "no": "18",
+    "title": "Marwan Mohsen",
+    "text": "Marwan Mohsen"
+   }
+  ]
+ },
+ {
+  "page": "2022 UEFA Champions League final",
+  "id": "liv22",
+  "xi": [
+   {
+    "pos": "GK",
+    "no": "1",
+    "title": "Alisson",
+    "text": "Alisson"
+   },
+   {
+    "pos": "RB",
+    "no": "66",
+    "title": "Trent Alexander-Arnold",
+    "text": "Trent Alexander-Arnold"
+   },
+   {
+    "pos": "CB",
+    "no": "5",
+    "title": "Ibrahima Konaté",
+    "text": "Ibrahima Konaté"
+   },
+   {
+    "pos": "CB",
+    "no": "4",
+    "title": "Virgil van Dijk",
+    "text": "Virgil van Dijk"
+   },
+   {
+    "pos": "LB",
+    "no": "26",
+    "title": "Andrew Robertson",
+    "text": "Andrew Robertson"
+   },
+   {
+    "pos": "CM",
+    "no": "14",
+    "title": "Jordan Henderson",
+    "text": "Jordan Henderson"
+   },
+   {
+    "pos": "CM",
+    "no": "3",
+    "title": "Fabinho (footballer, born 1993)",
+    "text": "Fabinho"
+   },
+   {
+    "pos": "CM",
+    "no": "6",
+    "title": "Thiago Alcântara",
+    "text": "Thiago Alcântara"
+   },
+   {
+    "pos": "RF",
+    "no": "11",
+    "title": "Mohamed Salah",
+    "text": "Mohamed Salah"
+   },
+   {
+    "pos": "CF",
+    "no": "10",
+    "title": "Sadio Mané",
+    "text": "Sadio Mané"
+   },
+   {
+    "pos": "LF",
+    "no": "23",
+    "title": "Luis Díaz (footballer, born 1997)",
+    "text": "Luis Díaz"
+   }
+  ]
+ },
+ {
+  "page": "2022 UEFA Champions League final",
+  "id": "real22",
+  "xi": [
+   {
+    "pos": "GK",
+    "no": "1",
+    "title": "Thibaut Courtois",
+    "text": "Thibaut Courtois"
+   },
+   {
+    "pos": "RB",
+    "no": "2",
+    "title": "Dani Carvajal",
+    "text": "Dani Carvajal"
+   },
+   {
+    "pos": "CB",
+    "no": "3",
+    "title": "Éder Militão",
+    "text": "Éder Militão"
+   },
+   {
+    "pos": "CB",
+    "no": "4",
+    "title": "David Alaba",
+    "text": "David Alaba"
+   },
+   {
+    "pos": "LB",
+    "no": "23",
+    "title": "Ferland Mendy",
+    "text": "Ferland Mendy"
+   },
+   {
+    "pos": "CM",
+    "no": "10",
+    "title": "Luka Modrić",
+    "text": "Luka Modrić"
+   },
+   {
+    "pos": "CM",
+    "no": "14",
+    "title": "Casemiro",
+    "text": "Casemiro"
+   },
+   {
+    "pos": "CM",
+    "no": "8",
+    "title": "Toni Kroos",
+    "text": "Toni Kroos"
+   },
+   {
+    "pos": "RF",
+    "no": "15",
+    "title": "Federico Valverde",
+    "text": "Federico Valverde"
+   },
+   {
+    "pos": "CF",
+    "no": "9",
+    "title": "Karim Benzema",
+    "text": "Karim Benzema"
+   },
+   {
+    "pos": "LF",
+    "no": "20",
+    "title": "Vinícius Júnior",
+    "text": "Vinícius Júnior"
+   }
+  ]
+ },
+ {
+  "page": "2023 UEFA Champions League final",
+  "id": "city23",
+  "xi": [
+   {
+    "pos": "GK",
+    "no": "31",
+    "title": "Ederson (footballer, born 1993)",
+    "text": "Ederson"
+   },
+   {
+    "pos": "CB",
+    "no": "25",
+    "title": "Manuel Akanji",
+    "text": "Manuel Akanji"
+   },
+   {
+    "pos": "CB",
+    "no": "3",
+    "title": "Rúben Dias",
+    "text": "Rúben Dias"
+   },
+   {
+    "pos": "CB",
+    "no": "6",
+    "title": "Nathan Aké",
+    "text": "Nathan Aké"
+   },
+   {
+    "pos": "DM",
+    "no": "5",
+    "title": "John Stones",
+    "text": "John Stones"
+   },
+   {
+    "pos": "DM",
+    "no": "16",
+    "title": "Rodri (footballer, born 1996)",
+    "text": "Rodri"
+   },
+   {
+    "pos": "RW",
+    "no": "20",
+    "title": "Bernardo Silva",
+    "text": "Bernardo Silva"
+   },
+   {
+    "pos": "AM",
+    "no": "17",
+    "title": "Kevin De Bruyne",
+    "text": "Kevin De Bruyne"
+   },
+   {
+    "pos": "AM",
+    "no": "8",
+    "title": "İlkay Gündoğan",
+    "text": "İlkay Gündoğan"
+   },
+   {
+    "pos": "LW",
+    "no": "10",
+    "title": "Jack Grealish",
+    "text": "Jack Grealish"
+   },
+   {
+    "pos": "CF",
+    "no": "9",
+    "title": "Erling Haaland",
+    "text": "Erling Haaland"
+   }
+  ]
+ },
+ {
+  "page": "2023 UEFA Champions League final",
+  "id": "inter23",
+  "xi": [
+   {
+    "pos": "GK",
+    "no": "24",
+    "title": "André Onana",
+    "text": "André Onana"
+   },
+   {
+    "pos": "CB",
+    "no": "36",
+    "title": "Matteo Darmian",
+    "text": "Matteo Darmian"
+   },
+   {
+    "pos": "CB",
+    "no": "15",
+    "title": "Francesco Acerbi",
+    "text": "Francesco Acerbi"
+   },
+   {
+    "pos": "CB",
+    "no": "95",
+    "title": "Alessandro Bastoni",
+    "text": "Alessandro Bastoni"
+   },
+   {
+    "pos": "RM",
+    "no": "2",
+    "title": "Denzel Dumfries",
+    "text": "Denzel Dumfries"
+   },
+   {
+    "pos": "CM",
+    "no": "23",
+    "title": "Nicolò Barella",
+    "text": "Nicolò Barella"
+   },
+   {
+    "pos": "CM",
+    "no": "77",
+    "title": "Marcelo Brozović",
+    "text": "Marcelo Brozović"
+   },
+   {
+    "pos": "CM",
+    "no": "20",
+    "title": "Hakan Çalhanoğlu",
+    "text": "Hakan Çalhanoğlu"
+   },
+   {
+    "pos": "LM",
+    "no": "32",
+    "title": "Federico Dimarco",
+    "text": "Federico Dimarco"
+   },
+   {
+    "pos": "CF",
+    "no": "10",
+    "title": "Lautaro Martínez",
+    "text": "Lautaro Martínez"
+   },
+   {
+    "pos": "CF",
+    "no": "9",
+    "title": "Edin Džeko",
+    "text": "Edin Džeko"
+   }
+  ]
+ }
+]
