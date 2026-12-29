@@ -4,7 +4,9 @@ Real-time multiplayer football trivia. Flutter app, Node/TypeScript game server,
 Read `docs/BRIEF.md` (requirements) and `PLAN.md` (architecture, rules, phases) before working.
 
 ## Status
-Planning. Waiting for the owner's approval of PLAN.md. No app code yet.
+Phase 1a. PLAN.md approved 2026-12-29; costs to be discussed later, so do not sign up for or buy anything.
+Three visual directions are in `docs/design/directions/index.html`. Waiting for the owner to pick one before building screens.
+Working assumption, not yet confirmed: players are 13+.
 
 ## Working rules
 - The owner is new to mobile development: explain briefly in plain language and give exact steps.
