@@ -311,5 +311,8 @@ const CREDITS=[
 "Public domain",
 "https://commons.wikimedia.org/wiki/File:Flag_of_the_Czech_Republic.svg",
 ""
-]
+],
+["c01", "1965–66 Inter Milan", "Unknown", "Public domain", "https://commons.wikimedia.org/wiki/File:1965%E2%80%9366_Inter_Milan.jpg", ""],
+["c02", "Real Madrid (1964)", "Nationaal Archief / Anefo", "CC BY-SA 3.0 nl", "https://commons.wikimedia.org/wiki/File:Real_Madrid_(1964).jpg", "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en"],
+["c03", "Racing vs celtic montevideo 1967", "Unknown", "Public domain", "https://commons.wikimedia.org/wiki/File:Racing_vs_celtic_montevideo_1967.jpg", ""]
 ];

@@ -9,6 +9,7 @@ Three visual directions: `docs/design/directions/index.html`. The owner has not 
 Full game-flow prototype (look approved by the owner: Penalty style with sticker characters): `docs/design/prototype/`. Next: Flutter app; waiting on the Android SDK licence, test phone and minimum age.
 Owner feedback 2026-12-29: every mode needs its own flow (friends: invite or link, then find an opposing team), 3v3 must show teams, and question types must be varied.
 Question bank: `docs/design/prototype/bank.js` (161 drafts, unsourced; each tagged with fields in `f`). Pictures: openly licensed only, recorded in `docs/CREDITS.md`.
+Lineup mode: everyone writes the names at once; 14 draft teams in `docs/design/prototype/clubs.js`.
 Battle Royale: no knockout before question 6; see PLAN.md section 5.
 Real club badges are not used (trademarks, brief); guess-the-club uses a blank crest with clues.
 Working assumption, not yet confirmed: players are 13+.
