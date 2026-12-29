@@ -14,3 +14,6 @@ Known limits: Wikidata has mistakes (about 1 in 100 career facts in the first re
 Faulty questions go in `BLOCK` in `questions.py`. Everything is a draft until a person has reviewed it.
 
 `content/data/` holds the text data from the last run (use it as `<data>`); `wd22.mjs` fetched the 2022 African final. Photos are not kept there.
+
+5. `teamphotos.py <folder>` (run last): real team photos before a match, writes `clubs3.js`. Players are placed by shirt number or caption, never by face.
+   The folder needs `<id>.jpg` and `meta.json`; a copy of `meta.json` with the photo links is in `content/data/teamphotos.json`.
