@@ -124,6 +124,14 @@ All numbers are server config. **(+)** marks something your brief didn't specify
 - Prototype balance check, 30 simulated matches: first knockout at question 6 to 11 (average 7.6), length 9 to 19 (average 15.6).
   The bots' skill is invented, so tune this again with real players.
 
+**Choosing the field** (owner request, 2026-12-29): Battle Royale, Duel, Team Battle and Free-for-all
+- Question 1 is the kick-off, with mixed questions. The fastest correct answer chooses the field for the next questions.
+- Fields: World Cup, Calcio, Nationalities, Premier League, La Liga, Africa & Arab. More can be added in the question bank.
+- The choice returns after question 4, or after questions 5, 9 and 13 in Battle Royale **(+)**. A field can't be chosen twice in a match **(+)**.
+- 8 seconds to choose, otherwise the server picks. If nobody is right, the next question decides **(+)**.
+- The host can switch it off **(+)**. "Fastest" uses server time with the delay allowance from section 4.
+- Challenge and Lineup don't use it, because players already choose there.
+
 **Duel:** 100 points per correct answer plus up to 50 for speed **(+)**. A tie uses the same sudden death.
 
 **Team Battle:** same scoring, summed. In a tie, teams play sudden-death rounds; the higher round score wins **(+)**.
