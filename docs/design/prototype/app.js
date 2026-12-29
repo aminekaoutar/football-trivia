@@ -142,7 +142,7 @@ const KITS={check:'<rect width="100" height="92" fill="#fff"/>'+Array.from({leng
 const kitSvg=k=>`<svg viewBox="0 0 100 92" style="height:86%;max-width:84%" aria-hidden="true"><defs><clipPath id="kc"><path d="M32 6L4 22L14 44L25 39V88H75V39L86 44L96 22L68 6Q50 20 32 6Z"/></clipPath></defs><g clip-path="url(#kc)">${KITS[k]}</g><path d="M32 6L4 22L14 44L25 39V88H75V39L86 44L96 22L68 6Q50 20 32 6Z" fill="none" stroke="#20184f" stroke-width="3"/></svg>`;
 function figure(q){
  if(q.t==='line')return `<div class="fig">${field(q.men.map(m=>man(m,m[0]?'q':0,'#20184f')).join(''))}</div>`;
- if(q.t==='pic')return `<div class="fig photo"><img src="${q.img}" alt=""><div class="tiles">${shuffle([...Array(20).keys()]).map((o,i)=>`<i data-o="${[7,11,12,6].includes(i)?14+o%6:o%16}"></i>`).join('')}</div></div>`;
+ if(q.t==='pic')return `<div class="fig photo">${q.img.includes('#')?`<img src="${q.img}" alt="" style="display:none"><div class="crop" style="background-image:url(${q.img.split('#')[0]});background-position:${q.img.split('#')[1]%3*50}% ${q.img.split('#')[1]>2?100:0}%"></div>`:`<img src="${q.img}" alt="">`}<div class="tiles">${shuffle([...Array(20).keys()]).map((o,i)=>`<i data-o="${[7,11,12,6].includes(i)?14+o%6:o%16}"></i>`).join('')}</div></div>`;
  if(q.img)return `<div class="fig photo ${q.t}"><img src="${q.img}" alt=""></div>`;
  if(q.t==='kit')return `<div class="fig" style="background:#ffb3c6;display:grid;place-items:center">${kitSvg(q.kit)}</div>`;
  if(q.t==='path')return `<div class="fig"><ol class="path" style="padding-top:0">${q.path.map((c,i)=>`<li><span class="d" style="width:22px">${i+1}</span>${tx(c)}</li>`).join('')}</ol></div>`;

@@ -9,3 +9,4 @@ build/
 *.keystore
 key.properties
 .DS_Store
+!content/build/
