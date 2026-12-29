@@ -1,7 +1,7 @@
 /* Clickable prototype of the game flow. Other players are simulated; nothing here is the real game code. */
 {
 const stage=document.getElementById('stage'),$=s=>stage.querySelector(s),$$=s=>[...stage.querySelectorAll(s)];
-let li=0,timers=[],M=null,R=null;
+let li=(()=>{try{const v=localStorage.getItem('ft-lang');if(v!==null)return +v}catch{}return Math.max(0,['en','fr','ar'].indexOf((navigator.language||'en').slice(0,2)))})(),timers=[],M=null,R=null;
 const LANG=['en','fr','ar'];
 const t=k=>STR[k][li],tx=a=>a[li],rnd=n=>Math.floor(Math.random()*n);
 const later=(f,ms)=>{const i=setTimeout(f,ms);timers.push(i);return i};
@@ -28,12 +28,15 @@ const on=(sel,f)=>$$(sel).forEach(e=>e.onclick=()=>f(e));
 const top_=(title,back)=>`<div class="top"><button class="x" id="back" aria-label="${t('back')}">${I.back}</button><h1 class="d">${title}</h1></div>`;
 
 /* ---------- Deck: unseen questions first, never twice in a match ---------- */
+{const have=new Set(QS.filter(q=>q.t==='mc').map(q=>q.q[0]));QS.push(...BANK2.filter(q=>q.t!=='mc'||!have.has(q.q[0])));
+ const known=Object.fromEntries(Object.entries(PL).map(([k,v])=>[v[0].toLowerCase(),k])),key={};for(const [k,v] of Object.entries(PLAYERS)){const o=known[v[0].toLowerCase()];if(o)key[k]=o;else PL[k]=v}QS.forEach(q=>{if(key[q.ans])q.ans=key[q.ans]});
+ const TOO_EASY=['p01','p02','p05','p06','p07','p14','p15','p16'];for(let i=QS.length;i--;){const q=QS[i];if(q.t==='pic'&&TOO_EASY.some(p=>q.img===`img/${p}.jpg`)||q.t==='hint'&&q.ans==='salah')QS.splice(i,1);else if(q.t==='team'&&!q.id.startsWith('g'))q.d=Math.min(4,q.d+1)}}
 let seen=[];try{seen=JSON.parse(localStorage.getItem('ft-seen')||'[]')}catch{}
 const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=rnd(i+1);[a[i],a[j]]=[a[j],a[i]]}return a};
-const FIELDS=['wc','cal','nat','epl','liga','afr'],PICKS={br:[1,5,9,13],team:[1,4],duel:[1,4],ffa:[1,4]};let pickOn=true;
-function pickQ(level,type,field){const used=M?.used||[],last=used.slice(-2).map(id=>QS.find(q=>q.id===id)?.t);
+const FIELDS=['wc','ucl','cal','epl','liga','afr','nat','run'],PICKS={br:[1,5,9,13],team:[1,4],duel:[1,4],ffa:[1,4]};let pickOn=true;
+function pickQ(level,type,field){const used=M?.used||[],past=used.map(id=>QS.find(q=>q.id===id)).filter(Boolean),last=past.slice(-2).map(q=>q.t),n=(p,v)=>past.filter(q=>(q[p]||q.t)===v).length;
  let pool=QS.filter(q=>(!type||q.t===type)&&!used.includes(q.id));if(field){const f=pool.filter(q=>q.f.includes(field));if(f.length)pool=f}if(!pool.length)pool=QS.filter(q=>!type||q.t===type);
- const cost=q=>(seen.includes(q.id)?10+seen.indexOf(q.id)/QS.length*4:0)+(level?Math.abs(q.d-level)*2:0)+(!type&&last.includes(q.t)?3:0)+Math.random()*1.5;
+ const cost=q=>(seen.includes(q.id)?10+seen.indexOf(q.id)/QS.length*4:0)+(level?Math.abs(q.d-level)*2:0)+(!type&&last.includes(q.t)?3:0)+(type?0:n('t',q.t)*1.1+n('k',q.k||q.t)*1.6)+Math.random()*1.5;
  const q=pool.map(q=>[cost(q),q]).sort((a,b)=>a[0]-b[0])[0][1];M?.used?.push(q.id);if(q.img)new Image().src=q.img;return q}
 function sawQ(q){seen=seen.filter(i=>i!==q.id);seen.push(q.id);try{localStorage.setItem('ft-seen',JSON.stringify(seen))}catch{}}
 
@@ -42,10 +45,11 @@ function home(){M=null;
  const m=(k,c)=>`<button class="strip" data-m="${k}" style="background:${c}"><span class="d">${t(k)}</span></button>`;
  show(`<div class="langs">${['EN','FR','ع'].map((l,i)=>`<button data-l="${i}" aria-pressed="${i===li}">${l}</button>`).join('')}</div>
  <svg class="grow" viewBox="0 0 390 385" preserveAspectRatio="xMidYMax slice" style="width:100%;overflow:hidden" aria-hidden="true"><rect y="-400" width="390" height="900" fill="#bfe6ee"/><path d="M-300 380L700 225V500H-300Z" fill="#1c8a4e"/><circle cx="300" cy="150" r="80" fill="#ffb3c6"/><g><path d="M20-30L150-30L176 118L92 136Z" fill="#fff"/><path d="M92 136L176 118L182 150L97 168Z" fill="#8e5230"/><path d="M97 168L182 150L212 286L142 300Z" fill="#ff5a1f"/><path d="M104 194L187 176L191 194L108 212ZM112 230L195 212L199 230L116 248Z" fill="#fff"/><path d="M140 292L212 278L262 306Q290 320 280 342L150 348Q136 322 140 292Z" fill="#20184f"/><path d="M196 300L214 294M210 310L228 303M224 320L242 313" stroke="#fff" stroke-width="6"/></g><g transform="translate(318 306)">${ball(100,'#fff','#20184f').replace('<svg','<svg x="-50" y="-50"')}</g></svg>
- <button class="strip" data-m="br" style="background:var(--orange);flex:.55;min-height:88px"><span class="d" style="font-size:31px;color:#fff">${t('br')}</span><span style="font-size:15px">${t('br_d')}</span></button>
+ <button class="play" id="pl"><span class="d">${t('play')}</span><span>${t('play_d')}</span></button>
+ <button class="cta alt" id="fr" style="clip-path:none;min-height:62px"><span class="d">${t('friends')}</span></button>
  <div class="modes">${m('team','#fff')}${m('duel','#ffb3c6')}${m('ffa','#ffb3c6')}${m('chal','#fff')}${m('line','#fff')}${m('prac','#ffb3c6')}</div>
- <button class="cta alt" id="fr"><span class="d">${t('friends')}</span></button><p style="background:var(--ink);color:#fff;text-align:center;font-size:13px;font-weight:400;padding:0 8px 4px">${t('preview')}</p><button id="cr" style="background:var(--ink);color:#fff;text-align:center;font-size:14px;min-height:44px;text-decoration:underline">${t('credits')}</button>`);on('#cr',credits);
- on('[data-l]',e=>{li=+e.dataset.l;home()});on('[data-m]',e=>e.dataset.m==='prac'?practice():lobby(e.dataset.m));on('#fr',()=>lobby('team',true))}
+ <p style="background:var(--ink);color:#fff;text-align:center;font-size:13px;font-weight:400;padding:6px 8px 0">${t('preview')}</p><button id="cr" style="background:var(--ink);color:#fff;text-align:center;font-size:14px;min-height:44px;text-decoration:underline">${t('credits')}</button>`);on('#pl',()=>match('br',[]));on('#cr',credits);
+ on('[data-l]',e=>{li=+e.dataset.l;try{localStorage.setItem('ft-lang',li)}catch{}home()});on('[data-m]',e=>e.dataset.m==='prac'?practice():lobby(e.dataset.m));on('#fr',()=>lobby('team',true))}
 
 /* ---------- Practice: every question type ---------- */
 const TYPES=['pic','team','flag','kit','line','hint','path','club','mc','tf'];
@@ -105,15 +109,15 @@ function nextQ(){const br=M.mode==='br',q=pickQ((br?RAMP:RAMP7)[M.qi]||4,'',M.fi
  M.round=k==='fin'?'fin':k||(M.sudden?'fin':'');if(!k)return ask(q);
  const pic=k==='gold'?ball(150,'#ffc62b','#20184f'):k==='warm'?`<div style="width:150px">${keeper}</div>`:`<div style="display:flex;gap:14px">${alive.map(x=>st(x.p,120)).join('')}</div>`;
  splash(k,k==='gold'?'#20184f':k==='fin'?'#e01f2d':'#1c8a4e',pic,t(k+'_d')+(M.deciding&&k!=='fin'?`<br><br>${t('kick_d')}`:''));later(()=>ask(q),k==='warm'?2600:2100)}
-const shirtIcons=()=>`<div style="display:grid;grid-template-columns:repeat(3,54px);gap:12px">${FIELDS.map(f=>fieldIcon(f,54,'#fff')).join('')}</div>`;
+const shirtIcons=()=>`<div style="display:grid;grid-template-columns:repeat(4,54px);gap:12px">${FIELDS.map(f=>fieldIcon(f,54,'#fff')).join('')}</div>`;
 function splash(k,bg,pic,text){show(`<div class="grow" style="background:${bg};color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;text-align:center;padding:24px"><div class="pop">${pic}</div><h1 class="d" style="font-size:38px">${t(k)}</h1><p style="font-size:19px;max-width:310px">${text}</p></div>`)}
 
 /* ---------- The fastest right answer chooses the field ---------- */
-const FI={wc:'<path d="M13 5H37V18Q36 30 28 33V38H35V45H15V38H22V33Q14 30 13 18Z"/><path d="M13 9H5Q5 21 14 23M37 9H45Q45 21 36 23" fill="none" stroke-width="4"/>',cal:'<path d="M6 8L20 5L25 17L44 25Q49 28 48 35H7Q3 22 6 8Z"/><path d="M9 38H15V44H9ZM22 38H28V44H22ZM37 38H43V44H37Z"/>',nat:'<path d="M8 3H13V47H8Z"/><path d="M15 6H46L39 17L46 28H15Z"/>',epl:'<path d="M5 40L3 13L15 24L25 6L35 24L47 13L45 40Z"/>',liga:'<circle cx="25" cy="25" r="11"/><path d="M25 2V10M25 40V48M2 25H10M40 25H48M9 9L14 14M36 36L41 41M41 9L36 14M14 36L9 41" stroke-width="5"/>',afr:'<path d="M25 2L31 18L48 19L35 30L39 47L25 38L11 47L15 30L2 19L19 18Z"/>'};
+const FI={ucl:'<path d="M12 4H38V20Q38 32 28 35V41H36V47H14V41H22V35Q12 32 12 20Z"/><path d="M12 10Q2 8 4 18Q6 27 14 27M38 10Q48 8 46 18Q44 27 36 27" fill="none" stroke-width="4"/>',run:'<path d="M28 2L8 29H22L18 48L42 19H27Z"/>',wc:'<path d="M13 5H37V18Q36 30 28 33V38H35V45H15V38H22V33Q14 30 13 18Z"/><path d="M13 9H5Q5 21 14 23M37 9H45Q45 21 36 23" fill="none" stroke-width="4"/>',cal:'<path d="M6 8L20 5L25 17L44 25Q49 28 48 35H7Q3 22 6 8Z"/><path d="M9 38H15V44H9ZM22 38H28V44H22ZM37 38H43V44H37Z"/>',nat:'<path d="M8 3H13V47H8Z"/><path d="M15 6H46L39 17L46 28H15Z"/>',epl:'<path d="M5 40L3 13L15 24L25 6L35 24L47 13L45 40Z"/>',liga:'<circle cx="25" cy="25" r="11"/><path d="M25 2V10M25 40V48M2 25H10M40 25H48M9 9L14 14M36 36L41 41M41 9L36 14M14 36L9 41" stroke-width="5"/>',afr:'<path d="M25 2L31 18L48 19L35 30L39 47L25 38L11 47L15 30L2 19L19 18Z"/>'};
 const fieldIcon=(f,w,c)=>`<svg viewBox="0 0 50 50" width="${w}" height="${w}" fill="${c}" stroke="${c}" aria-hidden="true">${FI[f]}</svg>`;
 function chooseField(w){M.owed=false;const me=w.p.id==='you',free=FIELDS.filter(f=>!M.taken.includes(f));let done=false;const T0=performance.now();
  show(`<div style="background:var(--ink);color:#fff;display:flex;align-items:center;gap:14px;padding:14px 16px">${st(w.p,58,{c:'pop',kit:M.mode==='team'?(w.team?NA:OR):0})}<h1 class="d" style="font-size:22px;flex:1">${me?t('youpick'):`${tx(w.p.n)} ${t('theypick')}`}</h1>${me?'<b class="d" id="sec" dir="ltr" style="font-size:30px"></b>':''}</div>
- <div class="zones" dir="ltr"><svg viewBox="0 0 100 150" preserveAspectRatio="none" fill="none" stroke="#fff" stroke-width="5" aria-hidden="true"><g><path vector-effect="non-scaling-stroke" d="M2 1.5H98V148.5H2ZM2 75H98M28 1.5V20H72V1.5M28 148.5V130H72V148.5"/><ellipse vector-effect="non-scaling-stroke" cx="50" cy="75" rx="19" ry="14"/></g></svg>${FIELDS.map(f=>`<button data-f="${f}" ${me&&free.includes(f)?'':'disabled'} class="${free.includes(f)?'':'used'}">${fieldIcon(f,46,'#20184f')}<span class="d">${t('f_'+f)}</span>${free.includes(f)?'':`<small>${t('played')}</small>`}</button>`).join('')}<div id="ball">${ball(38,'#fff','#20184f')}</div></div>`);
+ <div class="zones" dir="ltr"><svg viewBox="0 0 100 150" preserveAspectRatio="none" fill="none" stroke="#fff" stroke-width="5" aria-hidden="true"><g><path vector-effect="non-scaling-stroke" d="M2 1.5H98V148.5H2ZM2 75H98M28 1.5V20H72V1.5M28 148.5V130H72V148.5"/><ellipse vector-effect="non-scaling-stroke" cx="50" cy="75" rx="19" ry="14"/></g></svg>${FIELDS.map(f=>`<button data-f="${f}" ${me&&free.includes(f)?'':'disabled'} class="${free.includes(f)?'':'used'}">${fieldIcon(f,32,'#20184f')}<span class="d">${t('f_'+f)}</span>${free.includes(f)?'':`<small>${t('played')}</small>`}</button>`).join('')}<div id="ball">${ball(38,'#fff','#20184f')}</div></div>`);
  const take=f=>{if(done)return;done=true;M.field=f;M.taken.push(f);const z=$(`[data-f="${f}"]`),b=$('#ball').getBoundingClientRect(),r=z.getBoundingClientRect();$('#ball').style.transform=`translate(${r.left+r.width/2-b.left-19}px,${r.top+16-b.top}px) rotate(500deg)`;later(()=>{z.classList.add('won')},380);later(nextQ,1500)};
  on('[data-f]',e=>take(e.dataset.f));if(!me)return later(()=>take(free[rnd(free.length)]),1700);
  const c=()=>{if(done)return;const s=8-(performance.now()-T0)/1000;const e=$('#sec');if(e)e.textContent=Math.max(0,Math.ceil(s));s<=0?take(free[rnd(free.length)]):later(c,150)};c()}
@@ -236,12 +240,14 @@ const forms=m=>[m.n,m.a].flatMap(n=>{const w=norm(plain(n)).split(' ');return[..
 /* exact spellings win over near ones, so a close surname never steals another player's place */
 function whoIs(team,typed,have){const v=norm(typed.trim()).replace(/\s+/g,' ');if(v.length<2)return -1;for(const f of [(x)=>x===v,x=>near(v,x)]){const hits=team.men.map((m,i)=>forms(m).some(f)?i:-1).filter(i=>i>=0);if(hits.length)return hits.find(i=>!have.has(i))??hits[0]}return -1}
 let clubSeen=[];try{clubSeen=JSON.parse(localStorage.getItem('ft-clubs')||'[]')}catch{}
-function pickClub(photo,used){const p=shuffle(CLUBS.filter(c=>!!c.img===photo&&!used.includes(c.id))).sort((a,b)=>clubSeen.indexOf(a.id)-clubSeen.indexOf(b.id))[0];clubSeen=clubSeen.filter(i=>i!==p.id).concat(p.id);try{localStorage.setItem('ft-clubs',JSON.stringify(clubSeen))}catch{}return p}
-function lineup(n=0,force){const ps=M.players,me=ps[0],T=force||pickClub(n===0,M.used);M.used.push(T.id);M.club=T;const men=T.men,have=new Set(),firstBy={},T0=performance.now();let over=false,letters=false;
+const LV={milan89:3,barca11:1,united99:2,liverpool05:2,inter10:2,real02:2,ajax95:3,celtic67:4,juve96:3,chelsea12:1,porto04:2};CLUBS.forEach(c=>{c.lv??=c.img?4:LV[c.id];const f=FACES[c.id];if(f)c.men.forEach((m,i)=>m.p=f[i])});
+/* round 1 easy, round 2 medium, round 3 hard; a 1960s team photo comes up in one match out of four at most */
+function pickClub(n,used){const lv=n===2?(Math.random()<.25?4:3):n+1,at=c=>clubSeen.indexOf(c.id);const p=shuffle(CLUBS.filter(c=>c.lv===lv&&!used.includes(c.id))).sort((a,b)=>at(a)-at(b))[0];clubSeen=clubSeen.filter(i=>i!==p.id).concat(p.id);try{localStorage.setItem('ft-clubs',JSON.stringify(clubSeen))}catch{}return p}
+function lineup(n=0,force){const ps=M.players,me=ps[0],T=force||pickClub(n,M.used);M.used.push(T.id);M.club=T;const men=T.men,have=new Set(),firstBy={},T0=performance.now();let over=false,letters=false;
  ps.forEach(x=>{x.n=0;x.lives=0});
  const bots=ps.slice(1).flatMap(x=>{const k=4+rnd(6);return shuffle(men.map((_,i)=>i)).slice(0,k).map(i=>({x,i,at:6+Math.random()*(LN.secs-10)}))}).sort((a,b)=>a.at-b.at);
  const cell=i=>{const m=men[i],ok=have.has(i);return ok||over?shortN(nameOf(m)):letters?shortN(nameOf(m))[0]+'…':''};
- const marks=()=>T.img?men.map((m,i)=>`<i class="mk ${have.has(i)?'ok':''}" style="left:${m.x}%;top:${m.y}%">${i+1}</i>`).join(''):men.map((m,i)=>{const ok=have.has(i);return `<div class="man ${ok||over?'':'hid'} ${over&&!ok?'lost':''}" style="left:${m.x}%;top:${m.y}%">${shirtSvg(T.c,T.c==='#fff'?T.s:'#fff',ok||over?'':li===2?'؟':'?')}<b>${cell(i)}</b></div>`}).join('');
+ const marks=()=>T.img?men.map((m,i)=>`<i class="mk ${have.has(i)?'ok':''}" style="left:${m.x}%;top:${m.y}%">${i+1}</i>`).join(''):men.map((m,i)=>{const ok=have.has(i);return `<div class="man ${ok||over?'':'hid'} ${over&&!ok?'lost':''}" style="left:${m.x}%;top:${m.y}%">${m.p?`<i class="face" style="background-image:url(img/teams/${T.id}.jpg);background-position:${i*10}% 0;border-color:${T.c}"></i>`:shirtSvg(T.c,T.c==='#fff'?T.s:'#fff',ok||over?'':li===2?'؟':'?')}<b>${cell(i)}</b></div>`}).join('');
  const sheet=()=>T.img?`<ol class="sheet">${men.map((m,i)=>`<li class="${have.has(i)?'ok':over?'lost':''}"><i>${i+1}</i><b>${cell(i)}</b>${have.has(i)?I.ok:''}</li>`).join('')}</ol>`:'';
  show(`<div id="lh"></div><div class="lt"><b>${tx(T.title)}</b><span dir="ltr">${n+1}/${LN.teams}</span></div>
  <form class="wr" id="wr"><input id="in" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="done" aria-label="${t('ln_ph')}" placeholder="${t('ln_ph')}"><button>${t('ln_ok')}</button></form><p class="fb" id="fb" role="status">${t('ln_help')}</p>
