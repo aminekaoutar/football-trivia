@@ -8,6 +8,8 @@ Phase 1a. PLAN.md approved 2026-12-29; costs to be discussed later, so do not si
 Three visual directions: `docs/design/directions/index.html`. The owner has not picked one explicitly.
 Full game-flow prototype (assumed look: Penalty style with sticker characters): `docs/design/prototype/`. Waiting for approval before building Flutter screens.
 Owner feedback 2026-12-29: every mode needs its own flow (friends: invite or link, then find an opposing team), 3v3 must show teams, and question types must be varied.
+Question bank: `docs/design/prototype/bank.js` (93 drafts, unsourced). Pictures: openly licensed only, recorded in `docs/CREDITS.md`.
+Battle Royale: no knockout before question 6; see PLAN.md section 5.
 Real club badges are not used (trademarks, brief); guess-the-club uses a blank crest with clues.
 Working assumption, not yet confirmed: players are 13+.
 
