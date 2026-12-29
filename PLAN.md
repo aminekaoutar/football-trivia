@@ -112,13 +112,17 @@ Sudden death is a flag on later rounds, not a separate copy of the logic. In Lin
 
 All numbers are server config. **(+)** marks something your brief didn't specify.
 
-**Battle Royale**
+**Battle Royale** (revised 2026-12-29 after owner feedback)
 - 6 players, 2 lives, 15-second timer falling gradually to 8 seconds **(+)**.
-- After 15 questions the survivors go to sudden death **(+)**. Otherwise strong players could go far past 6 minutes.
-- If everyone left would go out together, they all enter sudden death. If only some would, they are out as normal.
-- In sudden death everyone correct, or everyone wrong, means nobody goes out.
-- After 5 sudden-death rounds, the lowest total time on correct sudden-death answers wins. Survivors always have the same
-  number correct there, so this is fair. If all 5 were missed by everyone: most correct in the match, then fastest, then a shared win **(+)**.
+- Question 1 is a free warm-up, and **nobody can be knocked out before question 6** **(+)**. Difficulty climbs from there.
+- **Golden ball** rounds (questions 5 and 9): the fastest correct answer wins back a life, or a keeper save at full lives **(+)**.
+- **Keeper save:** the first run of 3 correct answers blocks the next miss, once per match **(+)**.
+- **VAR:** once per match, remove two wrong answers. The server chooses which, so nothing leaks **(+)**.
+- **Penalty shootout:** the last two players go one against one; score when the other misses and you win **(+)**.
+- If everyone left would go out together, nobody does and the next round decides.
+- The match stops after 18 questions **(+)**: most lives, then most points.
+- Prototype balance check, 30 simulated matches: first knockout at question 6 to 11 (average 7.6), length 9 to 19 (average 15.6).
+  The bots' skill is invented, so tune this again with real players.
 
 **Duel:** 100 points per correct answer plus up to 50 for speed **(+)**. A tie uses the same sudden death.
 
@@ -200,11 +204,13 @@ hints which entry is right. App and server run the same shared test cases.
 
 ## 9. Questions: the biggest risk
 
-**100 questions cover only about 6 to 10 matches before repeats.** That suits testing, not launch. I suggest **at least 1,000 approved
+**100 questions cover only about 6 to 10 matches before repeats.** Unseen questions always come first and none repeats inside a match. That suits testing, not launch. I suggest **at least 1,000 approved
 questions** before going public. The CSV import and admin panel are built with that in mind.
 
 - Every question has a source, starts as draft and needs your approval. I can draft; a person should confirm facts and Arabic and French wording.
 - Public matches use approved questions only. The dev build can also show drafts.
+- **Real pictures:** Wikimedia Commons only, with author, licence and source recorded and shown on a credits screen. Player photos are
+  uncovered tile by tile, not edited. Old national-team photos marked public domain may be so only in some countries; have this checked.
 - **Player photos:** a free licence covers the photographer's copyright, not always the player's own image rights. Some licences also
   put conditions on edited versions such as crops. A professional should review this before launch; the other question types work without photos.
 
