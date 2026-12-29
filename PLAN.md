@@ -91,7 +91,7 @@ stateDiagram-v2
 ```
 
 Each player also has a state: `active`, `disconnected` (30-second rejoin window), `eliminated`, `spectating` or `left`.
-Sudden death is a flag on later rounds, not a separate copy of the logic. In Lineup mode, `OPEN` belongs to one player at a time.
+Sudden death is a flag on later rounds, not a separate copy of the logic. In Lineup mode, every player answers many times while the round is `OPEN`.
 
 ### Fair timing
 1. The server pings each player to estimate delay and clock offset.
@@ -141,7 +141,15 @@ All numbers are server config. **(+)** marks something your brief didn't specify
 **Challenge:** 5 turns each **(+)**, 10 seconds to pick a card, three different difficulties offered. A correct answer earns
 100 to 300 points by difficulty **(+)**. If nobody picks in time, the server chooses the easiest card.
 
-**Lineup:** 3 lives, 20 seconds a turn **(+)**. Public matches are 1v1; private rooms take up to 4 **(+)**.
+**Lineup** (changed at the owner's request, 2026-12-29): everyone writes the names at the same time
+- 4 players see the same famous club team: a real photo with players numbered 1 to 11, or shirts on a pitch when no free photo exists.
+- Each player fills a private sheet. Others see only how many names you have, never which ones.
+- 3 teams a match, 75 seconds each **(+)**. First letters appear for the last 25 seconds; the server sends them only then **(+)**.
+- 10 points a name, 5 more for finding it first, 20 more for a full team **(+)**. No penalty for a wrong name.
+- No suggestions while typing. Surnames are enough; small spelling mistakes pass, in Latin or Arabic letters. The server does the matching
+  and limits how fast names can be sent.
+- Prototype: 14 teams in `docs/design/prototype/clubs.js`. The 11 finals were matched against Wikipedia line-ups; the 3 photo teams follow
+  the Wikimedia Commons captions. On-pitch positions are from memory. All stay drafts until reviewed.
 
 **Typed answers:** one submission per question **(+)**, so nobody can guess repeatedly.
 

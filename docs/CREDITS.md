@@ -51,3 +51,6 @@ Before release, a professional should confirm the public-domain claims and the p
 | f07 | [Flag of Iraq (1963–1991)](<https://commons.wikimedia.org/wiki/File:Flag_of_Iraq_(1963%E2%80%931991).svg>) | See source page | Public domain |
 | f08 | [Flag of Serbia and Montenegro (1992–2006)](<https://commons.wikimedia.org/wiki/File:Flag_of_Serbia_and_Montenegro_(1992%E2%80%932006).svg>) | See source page | Public domain |
 | f09 | [Flag of Czechoslovakia](<https://commons.wikimedia.org/wiki/File:Flag_of_the_Czech_Republic.svg>) | Jaroslav Kursa | Public domain |
+| c01 | [1965–66 Inter Milan](<https://commons.wikimedia.org/wiki/File:1965%E2%80%9366_Inter_Milan.jpg>) | Unknown | Public domain |
+| c02 | [Real Madrid (1964)](<https://commons.wikimedia.org/wiki/File:Real_Madrid_(1964).jpg>) | Nationaal Archief / Anefo | [CC BY-SA 3.0 nl](<https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en>) |
+| c03 | [Racing vs celtic montevideo 1967](<https://commons.wikimedia.org/wiki/File:Racing_vs_celtic_montevideo_1967.jpg>) | Unknown | Public domain |

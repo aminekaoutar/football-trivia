@@ -55,7 +55,7 @@ function credits(){show(top_(t('credits'))+`<div class="grow" style="overflow:au
 const esc=x=>String(x).replace(/[&<>"']/g,c=>`&#${c.charCodeAt(0)};`);
 
 /* ---------- Lobby: invite friends, then look for opponents ---------- */
-const SIZE={br:6,duel:2,team:6,ffa:4,chal:2,line:2};
+const SIZE={br:6,duel:2,team:6,ffa:4,chal:2,line:4};
 const OR='#ff5a1f',NA='#ffffff';
 const P=(p,team=0)=>({p,team,score:0,lives:2,out:false,locked:false,ok:null,got:0,streak:0,save:false,card:''});
 function lobby(mode,room=false,party=[]){
@@ -227,20 +227,39 @@ const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f\u064b-\u0655\u0670\u064
 function finder(inp,pick){const box=$('.sug');const run=()=>{const v=norm(inp.value.trim());const hits=v.length<2?[]:Object.keys(PL).filter(k=>PL[k].some(n=>norm(n).split(' ').some((w,i,a)=>a.slice(i).join(' ').startsWith(v)))).slice(0,4);
  box.hidden=!hits.length;box.innerHTML=hits.map(k=>`<button data-k="${k}">${tx(PL[k])}</button>`).join('');box.querySelectorAll('button').forEach(b=>b.onclick=()=>{box.hidden=true;pick(b.dataset.k)})};inp.oninput=run;inp.onkeydown=e=>{if(e.key==='Enter')box.querySelector('button')?.click()}}
 
-/* ---------- Lineup mode ---------- */
-function lineup(){const [me,op]=M.players,done=new Set();[me,op].forEach(x=>x.lives=3);let turn=0,t0=0,lock=false,gen=0;
- show(`<div id="lh" style="background:var(--ink);color:#fff;padding:10px 14px"></div><div style="text-align:center;padding:8px 14px"><b>${tx(FR98.title)}</b></div><div class="find"><input id="in" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="${t('type')}" placeholder="${t('type')}"><div class="sug" hidden></div></div><div class="fig">${field(FR98.at.map(m=>man(m,1)).join(''))}</div>`);
- const inp=$('#in');finder(inp,k=>{if(turn===0&&!lock)play(k)});
- const head=()=>{$('#lh').innerHTML=`<div class="hr">${[me,op].map((x,i)=>`<div style="display:flex;gap:9px;align-items:center;${i?'flex-direction:row-reverse':''};${turn===i?'':'opacity:.55'}">${st(x.p,46)}<div><b class="d" style="font-size:25px">${x.score}</b><div class="pips" role="img" aria-label="${x.lives}">${[0,1,2].map(j=>`<i class="${j<x.lives?'':'off'}"></i>`).join('')}</div></div></div>`).join(`<div style="text-align:center;flex:1"><b>${turn?`${tx(op.p.n)} ${t('theirturn')}`:t('yourturn')}</b><div class="d" id="sec" dir="ltr" style="font-size:22px"></div></div>`)}</div>`};
- const flash=(s,bad)=>{$('.say')?.remove();$('.scr').insertAdjacentHTML('beforeend',`<div class="say ${bad?'bad':''}" role="status"><div class="d" style="font-size:25px">${s}</div></div>`)};
- function play(k){lock=true;const x=M.players[turn],m=FR98.at.find(a=>a[0]===k);if(m&&!done.has(k)){done.add(k);x.score++;const e=$(`[data-k="${k}"].man`);e.outerHTML=man(m,0,turn?'#20184f':'#ff5a1f').replace('class="man ','class="man pop2 ');flash(tx(PL[k]))}else{x.lives--;flash(k===null?t('late'):(done.has(k)?t('already'):t('notin'))+(PL[k]?`<small>${tx(PL[k])}</small>`:''),1)}
-  head();later(()=>{$('.say')?.remove();if(!x.lives){M.players.forEach(p=>p.score=p.lives?Math.max(p.score,x.score+1):p.score);return results()}if(done.size===11)return results();turn=1-turn;begin()},1300)}
- function begin(){lock=false;gen++;const g=gen;t0=performance.now();inp.value='';inp.disabled=turn===1;head();
-  if(turn)later(()=>{const rest=FR98.at.map(a=>a[0]).filter(k=>!done.has(k));play(Math.random()<.75?rest[rnd(rest.length)]:['vieira','henry','pires','blanc'][rnd(4)])},1900);
-  const c=()=>{if(g!==gen||lock)return;const s=20-(performance.now()-t0)/1000;const e=$('#sec');if(e)e.textContent=Math.ceil(s);if(s<=0&&!turn)return play(null);later(c,150)};c()}
- begin()}
+/* ---------- Lineup mode: everyone writes the names at the same time, each on a private sheet ---------- */
+const LN={secs:75,letters:25,teams:3,name:10,first:5,full:20};
+const plain=n=>n.replace(/\*/g,''),shortN=n=>(n.match(/\*([^*]+)/)||[,n])[1].trim();
+const nameOf=m=>li===2?m.a:m.n;
+function near(a,b){const max=b.length>=9?2:b.length>=5?1:0;if(a===b)return true;if(b.length===5&&a.length===5)return false;if(!max||Math.abs(a.length-b.length)>max)return false;let p=Array.from({length:b.length+1},(_,i)=>i);for(let i=1;i<=a.length;i++){const c=[i];for(let j=1;j<=b.length;j++)c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]===b[j-1]?0:1));p=c}return p[b.length]<=max}
+const forms=m=>[m.n,m.a].flatMap(n=>{const w=norm(plain(n)).split(' ');return[...w.map((_,i)=>w.slice(i).join(' ')),norm(shortN(n))]});
+/* exact spellings win over near ones, so a close surname never steals another player's place */
+function whoIs(team,typed,have){const v=norm(typed.trim()).replace(/\s+/g,' ');if(v.length<2)return -1;for(const f of [(x)=>x===v,x=>near(v,x)]){const hits=team.men.map((m,i)=>forms(m).some(f)?i:-1).filter(i=>i>=0);if(hits.length)return hits.find(i=>!have.has(i))??hits[0]}return -1}
+let clubSeen=[];try{clubSeen=JSON.parse(localStorage.getItem('ft-clubs')||'[]')}catch{}
+function pickClub(photo,used){const p=shuffle(CLUBS.filter(c=>!!c.img===photo&&!used.includes(c.id))).sort((a,b)=>clubSeen.indexOf(a.id)-clubSeen.indexOf(b.id))[0];clubSeen=clubSeen.filter(i=>i!==p.id).concat(p.id);try{localStorage.setItem('ft-clubs',JSON.stringify(clubSeen))}catch{}return p}
+function lineup(n=0,force){const ps=M.players,me=ps[0],T=force||pickClub(n===0,M.used);M.used.push(T.id);M.club=T;const men=T.men,have=new Set(),firstBy={},T0=performance.now();let over=false,letters=false;
+ ps.forEach(x=>{x.n=0;x.lives=0});
+ const bots=ps.slice(1).flatMap(x=>{const k=4+rnd(6);return shuffle(men.map((_,i)=>i)).slice(0,k).map(i=>({x,i,at:6+Math.random()*(LN.secs-10)}))}).sort((a,b)=>a.at-b.at);
+ const cell=i=>{const m=men[i],ok=have.has(i);return ok||over?shortN(nameOf(m)):letters?shortN(nameOf(m))[0]+'…':''};
+ const marks=()=>T.img?men.map((m,i)=>`<i class="mk ${have.has(i)?'ok':''}" style="left:${m.x}%;top:${m.y}%">${i+1}</i>`).join(''):men.map((m,i)=>{const ok=have.has(i);return `<div class="man ${ok||over?'':'hid'} ${over&&!ok?'lost':''}" style="left:${m.x}%;top:${m.y}%">${shirtSvg(T.c,T.c==='#fff'?T.s:'#fff',ok||over?'':li===2?'؟':'?')}<b>${cell(i)}</b></div>`}).join('');
+ const sheet=()=>T.img?`<ol class="sheet">${men.map((m,i)=>`<li class="${have.has(i)?'ok':over?'lost':''}"><i>${i+1}</i><b>${cell(i)}</b>${have.has(i)?I.ok:''}</li>`).join('')}</ol>`:'';
+ show(`<div id="lh"></div><div class="lt"><b>${tx(T.title)}</b><span dir="ltr">${n+1}/${LN.teams}</span></div>
+ <form class="wr" id="wr"><input id="in" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="done" aria-label="${t('ln_ph')}" placeholder="${t('ln_ph')}"><button>${t('ln_ok')}</button></form><p class="fb" id="fb" role="status">${t('ln_help')}</p>
+ ${T.img?`<div class="lp" dir="ltr" style="aspect-ratio:${T.ratio}"><img src="${T.img}" alt="${tx(T.title)}"><div id="mk"></div></div><div id="sh" class="grow"></div>`:`<div class="fig">${field('<div id="mk"></div>')}</div>`}<button class="cta alt" id="dn" style="min-height:54px;clip-path:none"><span class="d" style="font-size:18px">${t('ln_done')}</span></button>`);
+ const head=()=>{const h=$('#lh');h.innerHTML=ps.map(x=>`<div>${st(x.p,36)}<span><b class="d">${x.n}</b><small>${x===me?t('you'):tx(x.p.n)}</small></span></div>`).join('')+`<b class="d" id="sec" dir="ltr"></b>`};
+ const draw=()=>{$('#mk').innerHTML=marks();if($('#sh'))$('#sh').innerHTML=sheet()};
+ const say=(s,c='')=>{const f=$('#fb');f.className='fb '+c;f.textContent=s;f.style.animation='none';f.offsetWidth;f.style.animation=''};
+ const give=(x,i)=>{x.n++;x.score+=LN.name;const f=firstBy[i]===undefined;if(f){firstBy[i]=x;x.score+=LN.first}if(x.n===men.length)x.score+=LN.full;return f};
+ head();draw();const inp=$('#in');inp.focus({preventScroll:true});
+ $('#wr').onsubmit=e=>{e.preventDefault();if(over||!inp.value.trim())return;const i=whoIs(T,inp.value,have);
+  if(i<0)say(`${t('ln_no')}: ${inp.value.trim().slice(0,24)}`,'bad');else if(have.has(i))say(t('ln_dup'),'bad');else{have.add(i);const f=give(me,i);head();draw();say(plain(nameOf(men[i]))+(f?`. ${t('ln_first')}`:''),'good');if(have.size===men.length)return later(end,500)}
+  inp.value='';inp.focus({preventScroll:true})};
+ const run=u=>{let c=false;while(bots.length&&bots[0].at<=u){const b=bots.shift();give(b.x,b.i);c=true}if(c)head()};
+ function end(){if(over)return;over=true;inp.blur();run(1e9);head();draw();$('#wr').remove();say(have.size===men.length?t('ln_all'):`${t('ln_you')} ${have.size}/${men.length}`,have.size===men.length?'good':'');const last=n+1>=LN.teams;$('#dn').innerHTML=`<span class="d" style="font-size:20px">${t(last?'result':'ln_next')}</span>`;$('#dn').classList.remove('alt');$('#dn').onclick=()=>last?results():lineup(n+1)}
+ $('#dn').onclick=end;
+ const c=()=>{if(over)return;const u=(performance.now()-T0)/1000,s=LN.secs-u;run(u);const e=$('#sec');if(e){e.textContent=Math.max(0,Math.ceil(s));e.classList.toggle('hot',s<=10)}if(!letters&&s<=LN.letters){letters=true;draw();say(t('ln_letters'))}s<=0?end():later(c,150)};c()}
 
-window.__go={field:(i,taken=[],mode='team')=>{M={mode,players:[...PEOPLE.slice(0,3),...PEOPLE.slice(5,8)].map((p,i)=>P(p,i<3?0:1)),qi:4,used:[],vars:1,fields:true,taken,field:null};chooseField(M.players[i])},home,practice,credits,lobby,intro,lang:i=>{li=i},M:()=>M,
+window.__go={names:{plain,shortN,whoIs,norm},play:()=>{M={mode:"line",players:PEOPLE.slice(0,4).map((p,i)=>P(p,i)),qi:0,used:[]};lineup()},line:id=>{M={mode:'line',players:PEOPLE.slice(0,4).map((p,i)=>P(p,i)),qi:0,used:[]};lineup(0,CLUBS.find(c=>c.id===id))},field:(i,taken=[],mode='team')=>{M={mode,players:[...PEOPLE.slice(0,3),...PEOPLE.slice(5,8)].map((p,i)=>P(p,i<3?0:1)),qi:4,used:[],vars:1,fields:true,taken,field:null};chooseField(M.players[i])},home,practice,credits,lobby,intro,lang:i=>{li=i},M:()=>M,
  out:()=>{M={mode:'br',players:PEOPLE.slice(0,6).map((p,i)=>P(p,i)),qi:3,used:[],spec:true};M.players[0].out=M.players[5].out=true;M.players[0].rank=5;M.players[0].lives=0;outScreen(4)},
  ask:(mode,find)=>{const q=typeof find==='string'?QS.find(q=>q.t===find||q.img===find||q.kit===find||q.id===find):find;M={mode,type:q.t,players:[...PEOPLE.slice(0,3),...PEOPLE.slice(5,8)].slice(0,SIZE[mode]||1).map((p,i)=>P(p,mode==='team'?(i<3?0:1):i)),qi:1,used:[],vars:1};ask(q)},
  round:(qi,n)=>{M={mode:'br',players:PEOPLE.slice(0,6).map((p,i)=>P(p,i)),qi,used:[],vars:1};M.players.slice(n).forEach(x=>{x.out=true;x.lives=0});nextQ()}};
