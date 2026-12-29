@@ -5,7 +5,10 @@ Read `docs/BRIEF.md` (requirements) and `PLAN.md` (architecture, rules, phases) 
 
 ## Status
 Phase 1a. PLAN.md approved 2026-12-29; costs to be discussed later, so do not sign up for or buy anything.
-Three visual directions are in `docs/design/directions/index.html`. Waiting for the owner to pick one before building screens.
+Three visual directions: `docs/design/directions/index.html`. The owner has not picked one explicitly.
+Full game-flow prototype (assumed look: Penalty style with sticker characters): `docs/design/prototype/`. Waiting for approval before building Flutter screens.
+Owner feedback 2026-12-29: every mode needs its own flow (friends: invite or link, then find an opposing team), 3v3 must show teams, and question types must be varied.
+Real club badges are not used (trademarks, brief); guess-the-club uses a blank crest with clues.
 Working assumption, not yet confirmed: players are 13+.
 
 ## Working rules
