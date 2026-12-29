@@ -126,7 +126,7 @@ All numbers are server config. **(+)** marks something your brief didn't specify
 
 **Choosing the field** (owner request, 2026-12-29): Battle Royale, Duel, Team Battle and Free-for-all
 - Question 1 is the kick-off, with mixed questions. The fastest correct answer chooses the field for the next questions.
-- Fields: World Cup, Calcio, Nationalities, Premier League, La Liga, Africa & Arab. More can be added in the question bank.
+- Fields: World Cup, Champions League, Calcio, Premier League, La Liga, Africa & Arab, Nationalities, Surprise teams.
 - The choice returns after question 4, or after questions 5, 9 and 13 in Battle Royale **(+)**. A field can't be chosen twice in a match **(+)**.
 - 8 seconds to choose, otherwise the server picks. If nobody is right, the next question decides **(+)**.
 - The host can switch it off **(+)**. "Fastest" uses server time with the delay allowance from section 4.
@@ -144,11 +144,12 @@ All numbers are server config. **(+)** marks something your brief didn't specify
 **Lineup** (changed at the owner's request, 2026-12-29): everyone writes the names at the same time
 - 4 players see the same famous club team: a real photo with players numbered 1 to 11, or shirts on a pitch when no free photo exists.
 - Each player fills a private sheet. Others see only how many names you have, never which ones.
-- 3 teams a match, 75 seconds each **(+)**. First letters appear for the last 25 seconds; the server sends them only then **(+)**.
+- 3 teams a match, 75 seconds each **(+)**: an easy modern team, then a medium one, then a hard one. Finalists and surprise teams count
+  as much as champions. Each player is shown by a licensed photo where one exists; a 1960s team photo appears at most one match in four. First letters appear for the last 25 seconds; the server sends them only then **(+)**.
 - 10 points a name, 5 more for finding it first, 20 more for a full team **(+)**. No penalty for a wrong name.
 - No suggestions while typing. Surnames are enough; small spelling mistakes pass, in Latin or Arabic letters. The server does the matching
   and limits how fast names can be sent.
-- Prototype: 14 teams in `docs/design/prototype/clubs.js`. The 11 finals were matched against Wikipedia line-ups; the 3 photo teams follow
+- Prototype: 42 teams in `clubs.js` and `clubs2.js` (built by `content/build/lineups.py`). The finals were matched against Wikipedia line-ups; the 3 photo teams follow
   the Wikimedia Commons captions. On-pitch positions are from memory. All stay drafts until reviewed.
 
 **Typed answers:** one submission per question **(+)**, so nobody can guess repeatedly.
